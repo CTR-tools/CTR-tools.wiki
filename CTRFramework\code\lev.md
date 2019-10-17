@@ -13,7 +13,7 @@ The logical hierarchy of classes in the scene can be loosely represented as foll
   * PickupHeaders[]
   * PickupModels[]
   * AINavFrame[]
-  * ... other unknown arrays
+  * ... possibly other unknown arrays.
 	
 # [Scene.cs](../blob/master/ctr-tools/CTRFramework/code/lev/Scene.cs)
 Scene is a logical root class. This class takes LEV file as an input.
