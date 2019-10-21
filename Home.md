@@ -4,4 +4,5 @@ Welcome to the CTR-tools wiki!
 * [[Kaitai Struct tutorial]]
 
 # Project structure
-* [[CTRFramework\code\lev]]
+* [[CTRFramework\code\shared]] - helper classes
+* [[CTRFramework\code\lev]] - scene reading
