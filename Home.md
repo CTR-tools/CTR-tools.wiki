@@ -1,7 +1,7 @@
 Welcome to the CTR-tools wiki!
 
 # Tutorials
-* [[File system]]
+* [[CD contents]]
 * [[Kaitai Struct tutorial]]
 
 # Project structure
