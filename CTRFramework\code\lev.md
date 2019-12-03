@@ -37,7 +37,7 @@ Defines the data needed to extract proper texture from VRAM. This includes textu
 Unknown. Assumed to be related to collision or visibility.
 
 # [Skybox.cs](../blob/master/ctr-tools/CTRFramework/code/lev/Skybox.cs)
-Defines skybox - a set of vertices and face indices. Indices format unknown.
+Defines skybox - a set of vertices and face indices.
 
 # [PickupHeader.cs](../blob/master/ctr-tools/CTRFramework/code/lev/PickupHeader.cs)
 Basically used to put dynamic items on map such as crates, wumpa fruits, barrels, armadillos, crystals, CTR tokens, hub doors, etc. Defines location, size, script ID, etc.
