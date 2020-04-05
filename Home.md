@@ -1,8 +1,8 @@
 Welcome to the CTR-tools wiki!
 
 # Tutorials
-* [[Language]]
 * [[CD contents]]
+* [[Language swap]]
 * [[Kaitai Struct tutorial]]
 
 # Project structure
