@@ -1,6 +1,7 @@
 Welcome to the CTR-tools wiki!
 
 # Tutorials
+* [[Language]]
 * [[CD contents]]
 * [[Kaitai Struct tutorial]]
 
