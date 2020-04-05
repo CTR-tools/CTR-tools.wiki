@@ -12,7 +12,7 @@ So here is the list of gameshark codes to change text language in non-european r
 
 Attention! This is the code that would do the same thing, but it doesn't work, cause translation files were not done yet in this version (all english).
 
-## NTSC-J Retail (SPCS_101.18)
+## NTSC-J Retail (SCPS_101.18)
 D003475c 00EA\
 1003475c 0001
 
