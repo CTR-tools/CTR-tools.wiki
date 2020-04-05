@@ -36,6 +36,10 @@ If missing: scrapbook won't play.
 Contains a japanese exclusive movie and an additional executable that plays this movie.
 If missing: bonus movie won't play.
 
+### SPYRO2.EXE and SPYRO2 folder - _not required_
+Basically, Spyro 2 demo files. Can be safely removed as it only loads via cheat code.
+If missing: after the cheat code is used, the game will freeze, trying to load the missing demo.
+
 ### Padding file - _not required_
 Does not contain any data. May be called:
 * LAST.BIN
