@@ -5,7 +5,7 @@ Main game data container for most of the used content, hence the "big file". Thi
 * bigfile.big - found on retail releases and leaked betas
 * sampler.big - found in various demos
 
-### LEV
+### LEV: [[CTRFramework\code\lev]]
 This is a container for game scenes. A game scene typically contains static level mesh, various animated dynamic models,  AI paths, etc. It is used for both game levels, cutscene sequences, credits and such. Basically, everything in the game is a scene, including main menu, intro cutscenes and various game modes.
 
 ### VRAM
