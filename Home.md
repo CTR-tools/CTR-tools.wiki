@@ -2,6 +2,7 @@ Welcome to the CTR-tools wiki!
 
 # Tutorials
 * [[CD contents]]
+* [[File formats]]
 * [[Language swap]]
 * [[Kaitai Struct tutorial]]
 
