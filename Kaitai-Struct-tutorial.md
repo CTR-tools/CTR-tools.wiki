@@ -9,3 +9,5 @@ How to use Kaitai-Struct Web IDE (lev file example):
 * Open Local storage list (files are not uploaded anywhere, they are in your browser's cache).
 * Double click both your ksy and lev files.
 * There you go, object tree panel shows you the file stucture and the values are highlighted in hex viewer.
+
+![Kaitai Web IDE example](https://i.imgur.com/Y48nEhp.png)
