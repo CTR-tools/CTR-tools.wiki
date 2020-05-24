@@ -2,7 +2,7 @@ Welcome to the CTR-tools wiki!
 
 # CTR-tools
 * [[Tools description]]
-* [[Double click conversion]] - file types setup
+* [[Double click conversion]] - file associations setup
 
 # Tutorials
 * [[CD contents]]
