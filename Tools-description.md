@@ -4,23 +4,23 @@ A brief description for every tool in the pack.
 CTRFramework is a shared DLL you can use in your own projects. It is designed to contain a parser and required data for every supported format.
 
 ## bigtool
-Extracts/builds BIGFILE.BIG.
-
+bigtool can extract and build BIGFILE.BIG.
 Usage: you can drag'n'drop big and txt files on the tool's icon or you can use command line.
 
-Extracting example: bigtool.exe C:\example\bigfile.big
-* This will create a text file containing a list of all files and a folder with actual extracted contents. 
-* Some files will be named based on the filelist.txt entries. Current list only fits NTSC-U and NTSC-J release versions of the game.
-* Zero-byte files are not exported at all (helps with SAMPLER.BIG from demos).
+Extraction: bigtool.exe C:\example\bigfile.big
+* This will create a text file containing a list of all files and a folder with actual extracted contents. You must use this file later to rebuild BIG (don't modify it if you're not sure what you're doing!).
+* Zero-byte entries are treated as missing file (helps with SAMPLER.BIG from demos).
 
 Building: bigtool.exe C:\example\bigfile.txt
-* Given the file list, it will generate BIGFILE.BIG. Please note: it will overwrite existing file.
-* If the file listed doesn't exist, it will be written to BIG as a zero-byte entry (for example useful to remove STR thumbnails).
+* Given the file list, it will generate BIGFILE.BIG. Please note: it will overwrite existing file, if any.
+* If the listed file doesn't exist, it will be treated as a zero-byte entry (for example, useful to remove STR thumbnails).
 
-## mpktool
-Planned to be an extractor for mpk files. As of now just prints the list of contained models.
+The basic version detection algo description inside the tool:
+1. Calculate BIGFILE.BIG MD5 checksum
+2. Compare to the list of known files from versions.json
+3. If MD5 found, use known list of filenames to extract
+4. If no checksum found, tool selects the filelist based on the amount of files.
 
-Usage: mpktool.exe C:\example\somefile.mpk
 
 ## lng2txt
 Converts LNG files into text files and back. LNG files contain all the strings used in the game, thus allows to localize the game in any language based on latin alphabet.
@@ -28,17 +28,30 @@ Converts LNG files into text files and back. LNG files contain all the strings u
 Usage: lng2txt.exe C:\example\somefile.lng
 * Note: | is considered a new line character
 
+While translating, keep in mind that you cannot change string order and add or remove entries. Also, you're limited to the original CTR charset.
+
+
 ## model_reader
-This tool takes a single CTR scene (\*.lev file) or a folder as an input and exports textured and vertex colored mesh of the level for low and mid levels LODs in modified OBJ format (vcolor support by MeshLab). Hence MeshLab is recommended as an intermediate converter.
+model_reader is designed to convert CTR 3D meshes to a plain text OBJ format. It is recommended to use MeshLab as an intermediate converter, because it suppors custom OBJ with vertex color defintion.
+
+Formats supported:
+* LEV - game scenes, including tracks and cutscenes
+* DYN - dynamic models, can be either a part of LEV (like seals, spider, crate), or a separate file (like trophy girls)
+* MPK - a container file for multiple DYNs. Also contains texture definitions for all the models inside, as well as UI.
 
 Usage:\
-modelreader.exe C:\example\somefile.lev\
+modelreader.exe C:\example\somefile.lev
 modelreader.exe C:\example\
 * Import tested in MeshLab and Blender.
 * Also supports ctr files as an input, but only outputs some info.
 * Ply support is temporarily dropped.
 
 Coco park exported example: https://imgur.com/a/v22A1Xk
+
+There are certain limitations of the tool that are cause by the fact that the formats are not fully recovered yet. This includes:
+* Only mid level textures are available.
+* Dynamic models aren't textured, normals are incorrect, animated models are not supported (garbage output).
+
 
 ## howl
 Extracts CSEQ and BNK files from KART.HWL.
@@ -56,4 +69,4 @@ Usage: use File menu or drag-drop CSEQ file on the application window.
 * Use "patch MIDI instruments" option in case if custom instrument mapping is available. You can also add own mappings, see ctrdata.json for the reference.
 
 ## viewer
-Loads and displays CTR scenes in 3D space. Put lev files in levels folder. All lev files are loaded at once, which may be used to load all 5 hub maps. Meant to be used with an XInput controller (XBOX360 Controller or similiar).
+Loads and displays CTR scenes in 3D space. Put lev and vram files in levels folder. All lev files are loaded at once, which may be used to load all 5 hub maps. Meant to be used with an XInput controller (XBOX360 Controller or similiar).
