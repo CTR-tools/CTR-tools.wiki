@@ -1,6 +1,6 @@
 Big file parser.
 
-## [BigFile.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.code/big/BigFile.cs)
+## [BigFile.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/big/BigFile.cs)
 Main class, provides shared method to create Big object from BIG or TXT filelist.
 
 `BigFile big = BigFile.FromFile("somepath\\bigfile.big");`
