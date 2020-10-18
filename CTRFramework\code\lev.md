@@ -36,7 +36,7 @@ Defines the data needed to extract proper texture from VRAM. This includes textu
 # [VisData.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/VisData.cs)
 Assumed to be related to collision and/or visibility. Contains a list of linked bounding boxes and some additional data. 
 
-# [Skybox.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/Skybox.cs)
+# [Skybox.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/SkyBox.cs)
 Defines skybox - a set of vertices and face indices.
 
 # [PickupHeader.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/PickupHeader.cs)
@@ -45,5 +45,5 @@ Basically used to put dynamic items on map such as crates, wumpa fruits, barrels
 # PickupModels
 Contains dynamic model mesh + animation. Basically, same content as in external CTR files. Not implemented yet, related code can be found in code\ctr folder
 
-# [AINavFrame.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/AINavFrame.cs)
-Not implemented yet, confirmed to contain AI paths. Assumed to contain 3 sections for each difficulty in the game.
+# [NavFrame.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/nav/NavFrame.cs)
+Confirmed to contain AI paths. Contains 3 arrays for each difficulty setting in the game.
