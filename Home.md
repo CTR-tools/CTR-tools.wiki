@@ -12,4 +12,5 @@ Welcome to the CTR-tools wiki!
 
 # Project structure
 * [[CTRFramework\code\shared]] - helper classes
-* [[CTRFramework\code\lev]] - scene reading
+* [[CTRFramework\code\big]] - BIG container parser
+* [[CTRFramework\code\lev]] - LEV scene reader
