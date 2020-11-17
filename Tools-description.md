@@ -32,7 +32,7 @@ While translating, keep in mind that you cannot change string order and add or r
 
 
 ## model_reader
-model_reader is designed to convert CTR 3D meshes to a plain text OBJ format. It is recommended to use MeshLab as an intermediate converter, because it suppors custom OBJ with vertex color defintion.
+model_reader is designed to convert CTR 3D meshes to a plain text OBJ format. It is recommended to use MeshLab as an intermediate converter, because it supports custom OBJ with vertex color defintion.
 
 Formats supported:
 * LEV - game scenes, including tracks and cutscenes
@@ -40,11 +40,11 @@ Formats supported:
 * MPK - a container file for multiple DYNs. Also contains texture definitions for all the models inside, as well as UI.
 
 Usage:\
-modelreader.exe C:\example\somefile.lev
+modelreader.exe C:\example\somefile.lev \
 modelreader.exe C:\example\
 * Import tested in MeshLab and Blender.
 * Also supports ctr files as an input, but only outputs some info.
-* Ply support is temporarily dropped.
+* Ply support is dropped.
 
 Coco park exported example: https://imgur.com/a/v22A1Xk
 
