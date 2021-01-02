@@ -1,4 +1,6 @@
-Crash Team Racing formats are documented using kaitai-struct - a general purpose declarative language to generate binary data parsers for various languages. Available KSY files are stored in [formats folder](../tree/master/formats).
+Crash Team Racing formats are documented using Kaitai Struct - a general purpose declarative language to generate binary data parsers for various languages. Available KSY files are stored in [formats folder](../tree/master/formats).
+
+Kaitai Struct documentation available here: [https://doc.kaitai.io/index.html](https://doc.kaitai.io/index.html)
 
 How to use Kaitai-Struct Web IDE (lev file example):
 * Open [[https://ide.kaitai.io/]] in your browser.
