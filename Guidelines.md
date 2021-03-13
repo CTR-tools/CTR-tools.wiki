@@ -1,0 +1,11 @@
+# Guidelines
+## Classes design
+Classes are designed to be read and written in a uniform way. Every class is expected to contain:
+- an empty ```constructor()``` (fields should be assigned some default values). 
+- ```constructor(BinaryReaderEx)```
+- a ```Read(BinaryReaderEx)``` method that reads class data starting from current position
+- a ```Write(BinaryReaderEx)``` method that writes class data starting from current position
+- a static ```FromReader(BinaryReaderEx)``` method that returns class instance
+- a static ```FromFile(string)``` method that returns class instance and wraps reader creation
+
+```BinaryReaderEx``` and ```BinaryWriterEx``` are extension classes derived from standard System.IO classes.
