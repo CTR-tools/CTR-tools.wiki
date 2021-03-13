@@ -1,7 +1,7 @@
 This article provides a brief description for the various file formats found in Crash Team Racing Games. Some game data does not contain any extensions within the game, so they were chosen to reflect the type of content as close as possible.
 
 ### BIG: [[CTRFramework\code\big]]
-Main game data container for most of the used content, hence the "big file". This is a simple chunk of data with the table of size/offset to the file, used to recover the exact sector the file is located at. Big file doesn't contain any filenames, hence most of the files extracted were manually renamed to reflect its content. Possible names:
+Main game data container for the majority of the game content, hence the "big file". This is a simple chunk of data with the table of size/offset to the file, used to recover the exact sector the file is located at. Big file doesn't contain any filenames, hence most of the files extracted were manually renamed to reflect its content. Possible names:
 * bigfile.big - found on retail releases and leaked betas
 * sampler.big - found in various demos
 
