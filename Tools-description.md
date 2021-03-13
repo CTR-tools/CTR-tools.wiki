@@ -1,7 +1,4 @@
-A brief description for every tool in the pack.
-
-## CTRFramework
-CTRFramework is a shared DLL you can use in your own projects. It is designed to contain a parser and required data for every supported format.
+A brief description for every tool in the pack. Since most of the tools are command line tools, please refer to [[Double click conversion]] if you're uncomfortable with command line or drag-n-dropping.
 
 ## bigtool
 bigtool can extract and build BIGFILE.BIG.
@@ -32,12 +29,12 @@ While translating, keep in mind that you cannot change string order and add or r
 
 
 ## model_reader
-model_reader is designed to convert CTR 3D meshes to a plain text OBJ format. It is recommended to use MeshLab as an intermediate converter, because it supports custom OBJ with vertex color defintion.
+model_reader is used to convert CTR 3D meshes to a plain text OBJ format. It is recommended to use MeshLab as an intermediate converter, because it supports custom OBJ with vertex color defintion.
 
 Formats supported:
-* LEV - game scenes, including tracks and cutscenes
-* DYN - dynamic models, can be either a part of LEV (like seals, spider, crate), or a separate file (like trophy girls)
-* MPK - a container file for multiple DYNs. Also contains texture definitions for all the models inside, as well as UI.
+* LEV - Input only - game scenes, including tracks and cutscenes.
+* CTR - Limited input/limited output - dynamic models, can be either a part of LEV (like seals, spider, crate), or a separate file (like trophy girls).
+* MPK - Input only - a container file for multiple CTR files. Also contains texture definitions for all the models inside, as well as UI.
 
 Usage:\
 modelreader.exe C:\example\somefile.lev \
@@ -59,7 +56,8 @@ Extracts CSEQ and BNK files from KART.HWL.
 Usage: howl.exe C:\example\kart.hwl
 * This will create kart.hwl_data folder with all the sequences and sound banks.
 
-## cseq
+
+## cseq - deprecated, part of ctr-tools-gui
 Reads CSEQ files and exports to MIDI. See project dependencies.
 
 Usage: use File menu or drag-drop CSEQ file on the application window.
@@ -68,5 +66,14 @@ Usage: use File menu or drag-drop CSEQ file on the application window.
 * Double-clicking the track will bring MIDI file save dialog.
 * Use "patch MIDI instruments" option in case if custom instrument mapping is available. You can also add own mappings, see ctrdata.json for the reference.
 
-## viewer
-Loads and displays CTR scenes in 3D space. Put lev and vram files in levels folder. All lev files are loaded at once, which may be used to load all 5 hub maps. Meant to be used with an XInput controller (XBOX360 Controller or similiar).
+
+## ctrviewer
+Loads and displays CTR scenes in 3D space. Recommended to be used with an XInput controller (XBOX360 Controller or similiar), mouse input is supported as well. Put bigfile.big in root folder to be able to select files from the menu or put lev/vrm files in levels folder. 
+
+
+## CTR-tools-gui
+Intended to be a frontend for all CTRFramework functionality in a single app, which might be easier to access, but less convenient in some scenarios.
+
+
+## CTRFramework
+CTRFramework is a shared DLL you can use in your own projects. It is designed to contain a parser and required data for every supported format, as  well as additional data like filename lists for different game versions, etc.
