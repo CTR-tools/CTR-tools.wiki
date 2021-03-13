@@ -5,6 +5,9 @@ Classes are designed to be read and written in a uniform way. Every class is exp
 - a ```Read(BinaryReaderEx)``` method that reads class data starting from current position
 - a ```Write(BinaryReaderEx)``` method that writes class data starting from current position
 - a static ```FromReader(BinaryReaderEx)``` method that returns class instance
-- if class data can be stored as a standalone file: a static ```FromFile(string)``` method that returns class instance and wraps reader creation
+
+If class data can be stored as a standalone file:
+- a static ```FromFile(string)``` method that returns class instance and wraps reader creation
+- ```Save(string)``` method that wraps writer creation and saves class data to file
 
 ```BinaryReaderEx``` and ```BinaryWriterEx``` are extension classes derived from standard System.IO classes.
