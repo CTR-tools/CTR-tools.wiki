@@ -1,5 +1,4 @@
-# Guidelines
-## Class design
+# Class design
 Classes are designed to be read and written in a uniform way. Every class is expected to contain:
 - an empty ```constructor()``` (fields should be assigned some default values). 
 - ```constructor(BinaryReaderEx)```
