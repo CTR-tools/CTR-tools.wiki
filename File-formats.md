@@ -11,7 +11,7 @@ This is a container for game scenes. A game scene typically contains of static l
 ### VRM: [[CTRFramework\code\vrm]]
 A simple container for pre-baked raw VRAM data in TIM format. May contain 1 or 2 TIM images, copied directly to VRAM. Textures are typically stored in an indexed 4-bit format (16 colors). Palettes included, but LEV file is required to extract texture data correctly.
 
-### DYN: [[CTRFramework\code\dyn]]
+### CTR: [[CTRFramework\code\ctr]]
 Additional 3D model format that supports animation. Typically used for every model that can be animated (characters, animals) and/or instanced multiple times (crates, wumpas). Can be a part of LEV, MPK or as a standalone file.
 
 ### MPK: [[CTRFramework\code\mpk]]
