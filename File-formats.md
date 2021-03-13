@@ -15,7 +15,7 @@ A simple container for pre-baked raw VRAM data in TIM format. May contain 1 or 2
 Additional 3D model format that supports animation. Typically used for every model that can be animated (characters, animals) and/or instanced multiple times (crates, wumpas). Can be a part of LEV, MPK or as a standalone file.
 
 ### MPK: [[CTRFramework\code\mpk]]
-This is a container for multiple DYN animated models. Typically stores characters and weapons required for certain game mode. Also contains definitions for UI textures.
+This is a container for multiple CTR animated models. Typically stores characters and weapons required for certain game mode. Also contains definitions for UI textures.
 
 ### LNG: [[CTRFramework\code\lng]]
 Localization files. Bascially, an ordered list of strings. Every string within the game has an index, found in the localization file. This allows to change game language on the fly at run time.
