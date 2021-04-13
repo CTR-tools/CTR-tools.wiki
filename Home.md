@@ -8,6 +8,7 @@ Welcome to the CTR-tools wiki!
 * [[CD contents]]
 * [[File formats]]
 * [[Language swap]]
+* [[Game translation]]
 * [[Kaitai Struct tutorial]]
 
 # Source code
