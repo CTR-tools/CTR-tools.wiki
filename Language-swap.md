@@ -1,6 +1,6 @@
 Crash Team Racing is a multilingual application, as we know PAL release allows to choose from 6 different european languages. This is achieved by keeping all the text and sounds in separate files that the game can load at runtime.
 
-The sound data is usually heavy, so american and japanese releases only provide sounds for target languages. However, text translation files (referred to as .lng in ctr-tools) are just a few kilobytes in size, so they are easily included in every release. Then the game code does something like this: LoadLangFile(langIndex). There are 8 options for langIndex in total: 0 - ja, 1 - en, 2 - en2, 3 - fr, 4 - de, 5 - it, 6 - es, 7 - ne
+The sound data is usually heavy, so american and japanese releases only provide sounds for target languages. However, text translation files (referred to as .lng in ctr-tools) are just a few kilobytes in size, so they are easily included in every release. Then the game code does something like this: LoadLangFile(langIndex). There are 8 options for langIndex in total: 0 - ja, 1 - en, 2 - uk, 3 - fr, 4 - de, 5 - it, 6 - es, 7 - ne
 
 So here is the list of gameshark codes to change text language in non-european releases via patching the above mentioned function. All codes are provided for english language (0001). If you want another language, replace 1 with anything between 0 and 7. Keep in mind that this code has to be applied before the game starts, cause the function is called just once in the very beginning.
 
