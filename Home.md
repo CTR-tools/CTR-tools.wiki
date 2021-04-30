@@ -1,15 +1,16 @@
 Welcome to the CTR-tools wiki!
 
 # CTR-tools
-* [[Tools description]]
+* [[Tools description]] - a kind of general readme
 * [[Double click conversion]] - file associations setup
 
 # Tutorials
-* [[CD contents]]
-* [[File formats]]
-* [[Language swap]]
-* [[Game translation]]
-* [[Kaitai Struct tutorial]]
+* [[CD contents]] - learn about files found in various versions of the game
+* [[File formats]] - describes individual game formats
+* [[Language swap]] - learn how to seamlessly translate game to supported languages
+* [[Game translation]] - learn how to convert lng files and use charswap feature 
+* [[Kaitai Struct tutorial]] - learn how to use KSY file to preview stuctured game data in your browser
+* [[Custom model import]] - learn how to import custom model into the game
 
 # Source code
 * [[Coding guidelines]]
