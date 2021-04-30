@@ -1,9 +1,9 @@
 # Class design
-Classes are designed to be read and written in a uniform way. Every class is expected to contain:
+Classes are designed to be read and written in a uniform way. Every IO class is expected to contain:
 - an empty ```constructor()``` (fields should be assigned some default values). 
-- ```constructor(BinaryReaderEx)```
-- a ```Read(BinaryReaderEx)``` method that reads class data starting from current position
-- a ```Write(BinaryReaderEx)``` method that writes class data starting from current position
+- a ```constructor(BinaryReaderEx)``` that calls Read method
+- a ```Read(BinaryReaderEx)``` method that reads class data starting from current position, IRead interface
+- a ```Write(BinaryReaderEx)``` method that writes class data starting from current position, IWrite interface
 - a static ```FromReader(BinaryReaderEx)``` method that returns class instance
 
 If class data can be stored as a standalone file:
