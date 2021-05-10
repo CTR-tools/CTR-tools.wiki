@@ -21,7 +21,7 @@ This tutorial will guide you trough the process of exporting custom models in CT
 
 ![Converted model in the game](https://media.discordapp.net/attachments/815756269129826326/818347398689980456/car.jpg)
 
-# Additional notes
+## Additional notes
 1. For the scale reference you can use the default Blender's cube as the in-game kart is roughly ~2m in length.
 2. You can swap other characters too, simply change "crash" name with other names like "cortex", "coco", etc.
 3. Other game modes may still show the original model, because it is stored in MPK containers. There are multiple copies of the same model across the game files.
