@@ -1,0 +1,29 @@
+This tutorial will guide you trough the process of exporting custom models in CTR model format using model_reader tool.
+
+## Requirements
+1. Being able to rebuild BIGFILE.BIG and game ISO (follow the [[Rebuilding the ISO]] tutorial)
+2. ```Optional``` Have Blender installed, this tutorial will heavily rely on Blender, but you can use your own 3D editor you're comfortable with, if it supports PLY format.
+
+## Step-by-step guide
+1. Download sample file from samples folder (.blend for Blender, .ply for other editors) and open it.
+2. You should see a yellow RC car with the red siding, vertex colored, untextured.
+3. Select ```File -> Export -> Stanford (*.ply)```
+4. On the right side of the export dialog:
+   - Tick Format - ASCII checkbox
+   - Set Forward = -Z Forward
+   - Set Up = Y Up
+5. Save your file as crash.ply
+6. Drag and drop crash.ply file on the model_reader.exe. It will generate crash.ctr file.
+7. Move crash.ctr file to ```\bigfile\models\racers\hi``` folder, replacing the original file (you can make a backup).
+8. Rebuild the ISO and launch the game.
+9. Go to Time Trial and select Crash Bandicoot.
+10. Check if your model looks correctly in game.
+
+![Converted model in the game](https://media.discordapp.net/attachments/815756269129826326/818347398689980456/car.jpg)
+
+# Additional notes
+1. For the scale reference you can use the default Blender's cube as the in-game kart is roughly ~2m in length.
+2. You can swap other characters too, simply change "crash" name with other names like "cortex", "coco", etc.
+3. Other game modes may still show the original model, because it is stored in MPK containers. There are multiple copies of the same model across the game files.
+4. If your polygons flicker/disappear/getting covered by other polygons - avoid using long thin polygons, small polygons and don't place vertices too close to each other. CTR model resolution is only 1 byte per axis (256 unique values) as well as original PSX rendering artifacts (fixed point calculations, lack of z-buffer).
+5. Keep in mind the original polycount of ~250. Going beyond this limit will cause severe level rendering artifacts.
