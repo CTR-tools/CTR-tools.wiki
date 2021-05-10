@@ -5,7 +5,7 @@ This tutorial will guide you trough the process of exporting custom models in CT
 2. ```Optional``` Have Blender installed, this tutorial will heavily rely on Blender, but you can use your own 3D editor you're comfortable with, if it supports PLY format.
 
 ## Step-by-step guide
-1. Download sample file from samples folder (.blend for Blender, .ply for other editors) and open it.
+1. Download sample file from [samples folder](https://github.com/CTR-tools/CTR-tools/tree/master/samples/crash_custom) (.blend for Blender, .ply for other editors) and open it.
 2. You should see a yellow RC car with the red siding, vertex colored, untextured.
 3. Select ```File -> Export -> Stanford (*.ply)```
 4. On the right side of the export dialog:
