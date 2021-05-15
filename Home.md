@@ -7,7 +7,7 @@ Welcome to the CTR-tools wiki!
 ## Tutorials
 * [[CD contents]] - learn about files found in various versions of the game
 * [[File formats]] - describes individual game formats
-* [[Language swap]] - learn how to seamlessly translate game to supported languages
+* [[Language swap]] - learn how to seamlessly translate the game to supported PAL languages
 * [[Game translation]] - learn how to convert lng files and use charswap feature 
 * [[Kaitai Struct tutorial]] - learn how to use KSY file to preview stuctured game data in your browser
 * [[Rebuilding the ISO]] - learn how to rebuild main game data container and ISO image
