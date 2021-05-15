@@ -1,10 +1,10 @@
 Welcome to the CTR-tools wiki!
 
-# CTR-tools
+## CTR-tools
 * [[Tools description]] - a kind of general readme
 * [[Double click conversion]] - file associations setup
 
-# Tutorials
+## Tutorials
 * [[CD contents]] - learn about files found in various versions of the game
 * [[File formats]] - describes individual game formats
 * [[Language swap]] - learn how to seamlessly translate game to supported languages
@@ -13,7 +13,7 @@ Welcome to the CTR-tools wiki!
 * [[Rebuilding the ISO]] - learn how to rebuild main game data container and ISO image
 * [[Custom model import]] - learn how to import custom model into the game
 
-# Source code
+## Source code
 * [[Coding guidelines]]
 * [[CTRFramework\code\shared]] - helper classes
 * [[CTRFramework\code\big]] - BIG container parser
