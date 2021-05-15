@@ -25,5 +25,5 @@ This tutorial will guide you trough the process of exporting custom models in CT
 1. For the scale reference you can use the default Blender's cube as the in-game kart is roughly ~2m in length.
 2. You can swap other characters too, simply change "crash" name with other names like "cortex", "coco", etc.
 3. Other game modes may still show the original model, because it is stored in MPK containers. There are multiple copies of the same model across the game files.
-4. If your polygons flicker/disappear/getting covered by other polygons - avoid using long thin polygons, small polygons and don't place vertices too close to each other. CTR model resolution is only 1 byte per axis (256 unique values) as well as original PSX rendering artifacts (fixed point calculations, lack of z-buffer).
-5. Keep in mind the original polycount of ~250. Going beyond this limit will cause severe level rendering artifacts.
+4. If your polygons flicker/disappear/getting covered by other polygons - avoid using long thin polygons, small polygons and don't place vertices too close to each other. Min the original CTR model resolution, which is only 1 byte per axis (256 unique values) as well as original PSX rendering artifacts (fixed point calculations, lack of z-buffer, etc).
+5. Keep in mind the original polycount of ~250. Going beyond this limit will cause severe level rendering artifacts under certain conditions.
