@@ -25,7 +25,7 @@ extract_iso_files_here.txt```)
 _You don't really need all files to get the game running. You can check the full list of files here: [[CD Contents]]._
 
 ## Region awareness
-BAT script is meant to run with NTSC-U version. You'll have to slightly edit the script for other versions. This includes:
+BAT script is meant to run with NTSC-U release version. You might require to slightly edit the script for other versions. This includes:
 - update region variable (not really that important)
 - update big_name variable, if differs (like sampler instead of bigfile)
 - optionally remove/rename ctr_source.xml file to generate a new one
