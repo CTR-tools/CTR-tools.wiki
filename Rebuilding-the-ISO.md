@@ -1,4 +1,4 @@
-In order to rebuild CTR ISO for modding purposes you can use the tool chain provided in ```iso-rebuild``` folder. One set up correctly, it allows to rebuild the complete ISO image in 2 clicks.
+In order to rebuild CTR ISO for modding purposes you can use the tool chain provided in ```iso-rebuild``` folder. Once set up correctly, it allows to rebuild the complete ISO image in 2 clicks.
 
 Tool chain: https://github.com/CTR-tools/CTR-tools/tree/master/iso-rebuild
 
