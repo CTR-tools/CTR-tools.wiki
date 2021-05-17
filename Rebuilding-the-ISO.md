@@ -40,6 +40,8 @@ Most editors extract STR/XA as 2048 bytes per sector, which is incorrect for thi
 
 convert2336 is the tool I wrote that looks for STR and XA files in subfolder, loops through 2352 sectors and looks for sync pattern. If pattern is found throughout the whole file, it removes the headers of each sector, converting a 2352 file to a 2336. I don't know how correct is that in terms of the format or checksums, but it works. Maybe you can find other tool to do that. You can find the convert2336 tool in CTR-tools Discord server pinned in #iso-rebuild channel.
 
+Brief description for CD-ROM XA extension: https://en.wikipedia.org/wiki/CD-ROM#CD-ROM_XA_extension
+
 Alternative setup process for XA support
 - Copy all files from ISO to ctr_source folder
 - Remove ctr_source.xml if any
