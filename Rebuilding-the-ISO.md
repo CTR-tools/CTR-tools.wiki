@@ -15,7 +15,7 @@ _Warning, tools are not included in the repo folder! You'll have to download the
 - Check every folder, it contains a guiding placeholder txt file. Once you're familiar with the folder purpose, remove the file (i.e. ```
 extract_iso_files_here.txt```)
 - Extract all files from CTR ISO to ```ctr_source``` folder. There are multiple ways to perform this step, including various CD mounting software, various ISO editing software, etc. For example, you can use ```CDMage``` for this purpose - a free CD editing tool: https://www.romhacking.net/utilities/1435/
-- Make sure you don't have any placeholder files left in ```ctr_source``` folder. An important thing to remember is that older filesystems only allowed 8 chars per filename + 3 chars for extension, so if you have any long names there, it might fail to build. Double check that.
+- Make sure you don't have any placeholder files left in ```ctr_source``` folder. An important thing to remember is that older filesystems only allowed 8 chars per filename + 3 chars for extension, so if you have any long names there, it might fail to build. Double check that. You can learn more about CD-ROM standard at Wikipedia: https://en.wikipedia.org/wiki/CD-ROM
 - Now we're fine to run ```_INIT.BAT``` once. it will create a new ```bigfile``` folder with the original bigfile.big contents. You can now edit CTR files in this folder. At this step you might also want to backup your original bigfile.big in case your edits will crash the game, but you can always get the original file from your CD anyways.
 - Your workspace is now set up correctly for a basic rebuild.
 
