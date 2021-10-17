@@ -8,7 +8,7 @@ A class for individual file entry.
 Main class, provides shared method to create BigFile object from BIG or TXT filelist. Loads all data to RAM.
 * BigFile contains a list of BigEntries.
 
-```
+```C#
 BigFile big = BigFile.FromFile("somepath\\bigfile.big");
 
 foreach (var e in big.Entries)
@@ -20,7 +20,7 @@ foreach (var e in big.Entries)
 ## [BigFileReader.cs](../blob/master/ctr-tools/CTRFramework/Code/big/BigFileReader.cs)
 A reader class for bigfile. Allows to read individual BigEntries from disk without loading it all to RAM.
 
-```
+```C#
 using (BigFileReader reader = BigFileReader.FromFile("somepath\\bigfile.big"))
 {
 	while (reader.NextFile())
