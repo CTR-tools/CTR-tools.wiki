@@ -1,9 +1,31 @@
-Big file parser.
+This folder contains the code to process BIGFILE.BIG or SAMPLER.BIG found in the root of CTR CD.
 
-## [BigFile.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/big/BigFile.cs)
-Main class, provides shared method to create BigFile object from BIG or TXT filelist.
+## [BigEntry.cs](../blob/master/ctr-tools/CTRFramework/Code/big/BigEntry.cs)
+A class for individual file entry.
+* ParseAs method allows to interpret BigEntry data as another class.
 
-`BigFile big = BigFile.FromFile("somepath\\bigfile.big");`
+## [BigFile.cs](../blob/master/ctr-tools/CTRFramework/Code/big/BigFile.cs)
+Main class, provides shared method to create BigFile object from BIG or TXT filelist. Loads all data to RAM.
+* BigFile contains a list of BigEntries.
 
-## [BigEntry.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/big/BigEntry.cs)
-A class for individual file entry. BigFile contains a list of BigEntries.
+```
+BigFile big = BigFile.FromFile("somepath\\bigfile.big");
+
+foreach (var e in big.Entries)
+{
+	BigEntry entry = e;
+}
+```
+
+## [BigFileReader.cs](../blob/master/ctr-tools/CTRFramework/Code/big/BigFileReader.cs)
+A reader class for bigfile. Allows to read individual BigEntries from disk without loading it all to RAM.
+
+```
+using (BigFileReader reader = BigFileReader.FromFile("somepath\\bigfile.big"))
+{
+	while (reader.NextFile())
+	{
+		BigEntry entry = reader.ReadEntry();
+	}
+}
+```
