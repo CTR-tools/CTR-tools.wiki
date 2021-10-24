@@ -5,7 +5,6 @@ Welcome to the CTR-tools wiki!
 * [[Double click conversion]] - file associations setup
 
 ## Tutorials
-* [[Getting started]] - absolute basics for beginners
 * [[CD contents]] - learn about files found in various versions of the game
 * [[File formats]] - describes individual game formats
 * [[Language swap]] - learn how to seamlessly translate the game to supported PAL languages
