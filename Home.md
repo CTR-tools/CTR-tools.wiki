@@ -5,11 +5,12 @@ Welcome to the CTR-tools wiki!
 * [[Double click conversion]] - file associations setup
 
 ## Tutorials
+* [[Getting started]] - absolute basics for beginners
 * [[CD contents]] - learn about files found in various versions of the game
 * [[File formats]] - describes individual game formats
 * [[Language swap]] - learn how to seamlessly translate the game to supported PAL languages
-* [[Game translation]] - learn how to convert lng files and use charswap feature 
-* [[Kaitai Struct tutorial]] - learn how to use KSY file to preview stuctured game data in your browser
+* [[Game translation]] - learn how to convert LNG files and use charswap feature 
+* [[Kaitai Struct tutorial]] - learn how to use KSY file to preview structured game data in your browser
 * [[Rebuilding the ISO]] - learn how to rebuild main game data container and ISO image
 * [[Custom model import]] - learn how to import custom model into the game
 
