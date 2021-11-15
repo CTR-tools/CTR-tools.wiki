@@ -11,7 +11,7 @@ Welcome to the CTR-tools wiki!
 * [[Game translation]] - learn how to convert LNG files and use charswap feature 
 * [[Kaitai Struct tutorial]] - learn how to use KSY file to preview structured game data in your browser
 * [[Rebuilding the ISO]] - learn how to rebuild main game data container and ISO image
-* [[Texture replacment]] - learn how to replace in-game textures with custom ones
+* [[Texture replacement]] - learn how to replace in-game textures with custom ones
 * [[Custom model import]] - learn how to import custom model into the game
 
 ## Source code
