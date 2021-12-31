@@ -21,7 +21,7 @@ Contains various sfx sounds as well as music sequences used in the game. Possibl
 * KART\KART.HWL
 * SOUNDS\KART.HWL
 
-### XA folder - _not required_
+### XA folder - _not required_ (recommended to keep XNF file) 
 XA folder contains XA files, which is used to store various jingles (like start race) and various phrases. The sound quality is considerably higher than in HWL.
 
 XNF files are mapping the XA files for specific languages. ENG will describe english phrases, JPN - japanese, etc. In theory allows to swap the language on the fly, yet never implemented.
