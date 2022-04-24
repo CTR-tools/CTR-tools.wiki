@@ -13,7 +13,7 @@ This tutorial will guide you trough the process of exporting custom models in CT
    - Set Forward = -Z Forward
    - Set Up = Y Up
 5. Save your file as crash.ply
-6. Drag and drop crash.ply file on the model_reader.exe. It will generate crash.ctr file.
+6. Drag and drop crash.ply file on the model_reader.exe. It will generate crash.ctr file (you can use GUI tool for this step as well).
 7. Move crash.ctr file to ```\bigfile\models\racers\hi``` folder, replacing the original file (you can make a backup).
 8. Rebuild the ISO and launch the game.
 9. Go to Time Trial and select Crash Bandicoot.
@@ -27,3 +27,19 @@ This tutorial will guide you trough the process of exporting custom models in CT
 3. Other game modes may still show the original model, because it is stored in MPK containers. There are multiple copies of the same model across the game files.
 4. If your polygons flicker/disappear/getting covered by other polygons - avoid using long thin polygons, small polygons and don't place vertices too close to each other. Min the original CTR model resolution, which is only 1 byte per axis (256 unique values) as well as original PSX rendering artifacts (fixed point calculations, lack of z-buffer, etc).
 5. Keep in mind the original polycount of ~250. Going beyond this limit will cause severe level rendering artifacts under certain conditions.
+
+## Adding LODs
+Crash Team Racing is able to drop the level of details when model is located far enough from camera. This is achieved by simply storing additional less detailed models and distance from camera value that defines how far the model will disappear. By default there are 4 LOD levels, but you can have more or less LODs depending on your needs.
+
+Default arcade mode LOD levels for opponents:
+* hi - 320
+* med - 600
+* low - 1360
+* box - 8192 (box is literally the simplest model, like 10 tris)
+
+You can create model with LODs using GUI tool:
+1. Prepare 4 ply files for every LOD level and name accordingly.
+2. Drag-drop all 4 files on the GUI tool, it will open CTR tab automatically and populate the list on the right with your models.
+3. Press ```Model info``` button and make sure its name is ```crash``` (or another default character name you want to replace).
+4. Click on each model on the list and change LOD distance values to your preference (you can refer to the default vales listed above)
+5. Save your model.
