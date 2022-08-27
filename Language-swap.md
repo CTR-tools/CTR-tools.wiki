@@ -4,6 +4,8 @@ The sound data is usually heavy, so american and japanese releases only provide 
 
 So here is the list of gameshark codes to change text language in non-european releases via patching the above mentioned function. All codes are provided for english language (0001). If you want another language, replace 1 with anything between 0 and 7. Keep in mind that this code has to be applied before the game starts, cause the function is called just once in the very beginning.
 
+Fun fact: infamous "missing text" PAL bug is actually caused by language being initialized to 0, which is japanese, but japanese font is never loaded, hence no letters.
+
 Japanese version patched to use english text video example: https://www.youtube.com/watch?v=euf-TfxkIUA
 
 ## NTSC-U Retail (SCUS_944.26)
