@@ -11,3 +11,9 @@ If class data can be stored as a standalone file:
 - ```Save(string)``` method that wraps writer creation and saves class data to file
 
 ```BinaryReaderEx``` and ```BinaryWriterEx``` are extension classes derived from standard System.IO classes.
+
+# Arrow functions
+Arrow function ```=>``` is a preferred way to format oneliners or readonly fields (for example, a static method that just returns a new object)
+
+# var usage
+```var``` keyword is accepted for local declarations and ```foreach``` iterators.
