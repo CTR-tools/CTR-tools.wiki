@@ -17,3 +17,6 @@ Arrow function ```=>``` is a preferred way to format oneliners or readonly field
 
 # var usage
 ```var``` keyword is accepted for local declarations and ```foreach``` iterators.
+
+# Return early
+Return early is preferred for arguments validation, file system checks, etc.
