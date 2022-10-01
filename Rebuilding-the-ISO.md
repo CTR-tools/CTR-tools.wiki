@@ -3,7 +3,7 @@ In order to rebuild CTR ISO for modding purposes you can use the tool chain prov
 Tool chain: https://github.com/CTR-tools/CTR-tools/tree/master/iso-rebuild
 
 ## Tools used in the tool chain
-- ctr-tools - https://github.com/DCxDemo/CTR-tools - for BIG extraction
+- ctr-tools - https://github.com/CTR-tools/CTR-tools - for BIG extraction
 - mkpsxiso - https://github.com/Lameguy64/mkpsxiso - for ISO building
 - [optional] psxlicense - http://www.psxdev.net/forum/viewtopic.php?f=69&t=704 - for region licensing
 
@@ -23,7 +23,6 @@ _You don't really need all files to get the game running. You can check the full
 
 ## Region awareness
 BAT script is meant to run with NTSC-U release version. You might require to slightly edit the script for other versions. This includes:
-- update region variable (not really that important)
 - update big_name variable, if differs (like sampler instead of bigfile)
 - optionally remove/rename ctr_source.xml file to generate a new one
 
