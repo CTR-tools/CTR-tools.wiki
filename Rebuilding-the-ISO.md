@@ -2,7 +2,8 @@ In order to rebuild CTR ISO for modding purposes you can use the tool chain prov
 
 Tool chain: https://github.com/CTR-tools/CTR-tools/tree/master/iso-rebuild
 
-## Tools used in the tool chain
+## Tool chain dependencies
+These tools are required for the tool chain to work correctly:
 - ctr-tools - https://github.com/CTR-tools/CTR-tools - for BIG extraction
 - mkpsxiso - https://github.com/Lameguy64/mkpsxiso - for ISO building
 
