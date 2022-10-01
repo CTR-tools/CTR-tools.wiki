@@ -5,9 +5,8 @@ Tool chain: https://github.com/CTR-tools/CTR-tools/tree/master/iso-rebuild
 ## Tools used in the tool chain
 - ctr-tools - https://github.com/CTR-tools/CTR-tools - for BIG extraction
 - mkpsxiso - https://github.com/Lameguy64/mkpsxiso - for ISO building
-- [optional] psxlicense - http://www.psxdev.net/forum/viewtopic.php?f=69&t=704 - for region licensing
 
-_Warning, tools are not included in the repo folder! You'll have to download them separately._
+_Warning! Tools are not included in the repo folder! You'll have to download them separately._
 
 ## Preparitions
 - Download ```iso-rebuild``` folder and copy its contents anywhere on your hard drive. If your folder is ```C:\ctr-rebuild\```, the full path to ```_BUILD.BAT``` will look like ```C:\ctr_rebuild\_BUILD.BAT```. A common practice is to avoid spaces in folder name.
