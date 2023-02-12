@@ -1,4 +1,4 @@
-[[Back to CTRFramework|CTRFramework]]
+[[Home]] \\ [[CTRFramework]] \\ Big
 
 This folder contains the code to process BIGFILE.BIG or SAMPLER.BIG found in the root of CTR CD.
 
