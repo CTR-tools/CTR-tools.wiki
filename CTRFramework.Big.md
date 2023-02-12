@@ -1,5 +1,9 @@
 This folder contains the code to process BIGFILE.BIG or SAMPLER.BIG found in the root of CTR CD.
 
+## File format
+File format is documented in kaitai-struct here:
+https://github.com/CTR-tools/CTR-tools/blob/master/formats/ctr_big.ksy
+
 ## [BigEntry.cs](../blob/master/ctr-tools/CTRFramework/Code/big/BigEntry.cs)
 A class for individual file entry.
 * ParseAs method allows to interpret BigEntry data as another class.
