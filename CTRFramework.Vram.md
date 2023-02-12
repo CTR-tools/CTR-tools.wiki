@@ -1,4 +1,4 @@
-[[Back to CTRFramework|CTRFramework]]
+[[Home]] \\ [[CTRFramework]] \\ Vram
 
 This folder contains the code to operate PSX VRAM in a Crash Team Racing specific way. The implementation is not generic enough to be used by other projects of any sort, but can be used as a reference.
 
