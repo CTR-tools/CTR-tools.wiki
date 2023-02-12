@@ -1,4 +1,4 @@
-[[Back to CTRFramework|CTRFramework]]
+[[Home]] \\ [[CTRFramework]] \\ Shared
 
 This namespace contains various generic helper classes, aimed to shrink down the repeating IO code as well as generic types like vectors.
 
