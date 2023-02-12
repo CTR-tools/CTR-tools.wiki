@@ -22,4 +22,4 @@ NuGet packages are used for dynamic linking, this includes:
 --- TO DO, add namespaces for lev and ctr classes, currently in CTRFramework
 
 ## Data
-All the data used by the framework is located in the '''Data''' folder. Data files are mostly text lists of file names, sample names, versions, etc. Data files are ZIP-compressed and embedded to the compiled DLL.
+All the data used by the framework is located in the ```Data``` folder. Data files are mostly text lists of file names, sample names, versions, etc. Data files are ZIP-compressed and embedded to the compiled DLL.
