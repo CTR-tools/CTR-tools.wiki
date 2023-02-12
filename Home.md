@@ -16,6 +16,4 @@ Welcome to the CTR-tools wiki!
 
 ## Source code
 * [[Coding guidelines]]
-* [[CTRFramework\code\shared]] - helper classes
-* [[CTRFramework\code\big]] - BIG container parser
-* [[CTRFramework\code\lev]] - LEV scene reader
+* [[CTRFramework]]
