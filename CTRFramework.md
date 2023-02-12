@@ -1,3 +1,5 @@
+[[Back to main|Home]]
+
 CTRFramework project source code compilation produces a shared DLL assembly ready to be used by other applications. Within CTR-tools it is used by command line tools, viewer and GUI tool. Given the same version is compiled, all applications can use the same CTRFramework.dll.
 
 ## .NET target framework
