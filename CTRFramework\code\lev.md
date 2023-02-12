@@ -15,10 +15,10 @@ The logical hierarchy of classes in the scene can be loosely represented as foll
   * AINavFrame[]
   * ... possibly other unknown arrays.
 	
-# [Scene.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/Scene.cs)
+# [CtrScene.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/CtrScene.cs)
 Scene is a logical root class. This class takes LEV file as an input.
 
-# [SceneHeader.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/SceneHeader.cs)
+# [CtrSceneHeader.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/CtrSceneHeader.cs)
 This class defines the data found in the beginning of the file before the first array comes, about 0x200 bytes of data. It contains pointers to other arrays and some global data like background color, players' starting positions, etc.
 
 # [MeshInfo.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/MeshInfo.cs)
@@ -39,7 +39,7 @@ Assumed to be related to collision and/or visibility. Contains a list of linked 
 # [Skybox.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/SkyBox.cs)
 Defines skybox - a set of vertices and face indices.
 
-# [PickupHeader.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/PickupHeader.cs)
+# [CtrInstance.cs](../blob/master/ctr-tools/CTRFramework/CTRFramework.Code/lev/CtrInstance.cs)
 Basically used to put dynamic items on map such as crates, wumpa fruits, barrels, armadillos, crystals, CTR tokens, hub doors, etc. Defines location, size, script ID, etc.
 
 # PickupModels
