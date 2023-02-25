@@ -3,7 +3,7 @@
 CTRFramework project source code compilation produces a shared DLL assembly ready to be used by other applications. Within CTR-tools it is used by command line tools, viewer and GUI tool.
 
 ## .NET target framework
-CTRFramework targets latest LTS .NET Framework version, being 4.8 to date. VRAM section of the code relies on ```System.Drawing``` classes, hence it isn't possible to directly port it to .NET 5+ or .NET Standard at this point.
+CTRFramework targets .NET Framework version 4.6.2: it's the oldest framework version officially supported by Microsoft to date. VRAM section of the code relies on ```System.Drawing``` classes, hence it isn't possible to directly port it to .NET 5+ or .NET Standard at this point.
 
 ## Source code
 The original framework code is contained in the ```Code``` folder of the CTRFramework project. \
