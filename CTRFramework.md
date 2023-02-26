@@ -15,11 +15,12 @@ NuGet packages are used for dynamic linking, this includes:
 ## Namespaces
 * CTRFramework - base namespace
 * [[CTRFramework.Big]] - BIGFILE parser
+* [[CTRFramework.Models]] - instanced model parser: CTR
 * [[CTRFramework.Sound]] - sound parsers: HOWL, CSEQ, VAG, XA
 * [[CTRFramework.Vram]] - vram and texture parsers: VRM, TIM
 * [[CTRFramework.Lang]] - localization file parser: LNG
 * [[CTRFramework.Shared]] - various helper classes used in the framework \
---- TO DO, add namespaces for lev and ctr classes, currently in the base namespace
+--- TO DO, add namespaces for lev classes, currently in the base namespace
 
 ## Data
 All the data used by the framework is located in the ```Data``` folder. Data files are mostly text lists of file names, sample names, versions, etc. Data files are ZIP-compressed and embedded to the compiled DLL.
