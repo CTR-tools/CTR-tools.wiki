@@ -17,3 +17,4 @@ Welcome to the CTR-tools wiki!
 ## Source code
 * [[Coding guidelines]]
 * [[CTRFramework]]
+* [[PSX color]]
