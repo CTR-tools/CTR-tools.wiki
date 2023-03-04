@@ -1,4 +1,4 @@
-This article covers various PSX color handling peculiarities. This isn't CTR exclusive and is relevant to any PSX game.
+This article covers various PSX color handling peculiarities. This isn't CTR exclusive, it's about PSX hardware and is relevant to any PSX game.
 
 ## Vertex color
 You may have noticed that PSX models imported in modern editor are bland and darker than originally intended look. This is due to vertex color calculated differently in modern pipelines. These days we calculate the average value, but on PSX you just add the two. Given these inputs:
