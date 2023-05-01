@@ -8,15 +8,15 @@ Fun fact: infamous "missing text" PAL bug is actually caused by language being i
 
 Japanese version patched to use english text video example: https://www.youtube.com/watch?v=euf-TfxkIUA
 
-## NTSC-U Retail (SCUS_944.26)
+### NTSC-U Retail (SCUS_944.26)
 8003c818 0001
 
-## NTSC-U September Beta [Review Copy] (SLU__060.71 in ePSXe)
+### NTSC-U September Beta [Review Copy] (SLU__060.71 in ePSXe)
 8003b538 0001
 
 Attention! This is the code that would do the same thing, but it doesn't work, cause translation files were not done yet in this version (all english).
 
-## NTSC-J Retail (SCPS_101.18)
+### NTSC-J Retail (SCPS_101.18)
 D003475c 00EA\
 1003475c 0001
 
