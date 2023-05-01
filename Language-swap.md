@@ -22,6 +22,6 @@ D003475c 00EA\
 
 Attention! Unfortunately language swap freezes Cortex Castle in this version.
 
-## NTSC-J Extended demo (PCPX_961.83 or SLU__063.84 in ePSXe)
+### NTSC-J Extended demo (PCPX_961.83 or SLU__063.84 in ePSXe)
 D0034128 00EA\
 10034128 0001
