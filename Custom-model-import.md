@@ -26,7 +26,7 @@ This tutorial will guide you trough the process of exporting custom models in CT
 2. You can swap other characters too, simply change "crash" name with other names like "cortex", "coco", etc.
 3. Other game modes may still show the original model, because it is stored in MPK containers. There are multiple copies of the same model across the game files.
 4. If your polygons flicker/disappear/getting covered by other polygons - avoid using long thin polygons, small polygons and don't place vertices too close to each other. Mind the original CTR model resolution, which is only 1 byte per axis (256 unique values) as well as original PSX rendering artifacts (fixed point calculations, lack of z-buffer, etc).
-5. Keep in mind the original polycount of ~250. Going beyond this limit will cause severe level rendering artifacts under certain conditions.
+5. Keep in mind the original polycount of ~250. The farther beyond this limit, the higher the chance of severe level rendering artifacts to appear.
 6. While the format doesn't limit the amount of faces you can have, it does limit the amount of data you can read from. It means you are limited to 256 vertices (8 bits), 128 colors (7 bits) and 511 texture layouts (9 bits minus 0 for no texture).
 
 ## Adding LODs
