@@ -7,7 +7,7 @@ Welcome to the CTR-tools wiki!
 ## Tutorials
 * [[CD contents]] - learn about files found in various versions of the game
 * [[File formats]] - describes individual game formats
-* [[Level data extraction]] - describes the process of content extractions and reviews the resulting content
+* [[Level data extraction]] - describes the process of content extraction and reviews the resulting content
 * [[Language swap]] - learn how to seamlessly translate the game to supported PAL languages
 * [[Game translation]] - learn how to convert LNG files and use charswap feature 
 * [[Kaitai Struct tutorial]] - learn how to use KSY file to preview structured game data in your browser
