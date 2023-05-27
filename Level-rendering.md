@@ -12,4 +12,7 @@ Another known hardware problem to solve was texture wobbling and by the end of t
 
 In an attempt to address both issues at once, Naughty Dog came up with the idea, that pretty much resembles modern tesselation. Levels were made of the complex primitives, that would be represented by a single quad in a distance, then morph to 4 quads as you get closer, and finally these 4 quads are tesselated down to much smaller 16x16 grid, allowing to use mind blowing for psx 256x256 texture resolution.
 
-The primitive we address to as QuadBlock (originally called tFrag) contains 9 vertices. First 4 vertices form a lowest LoD quad, while the rest generates 
+The primitive we address to as QuadBlock (originally called tFrag) contains 9 vertices. First 4 vertices form a lowest LoD quad, while the rest generates mid level 4 quads. As low quad is subdivided at runtime, it seamlessly morphs into 4quad mesh. Then it loops through 3 texture LoDs and finally starts to subdivide into a much more detailed mesh.
+
+Another important thing to note is that final tesselated mesh is using an additional set of smaller tiles, instead of a big texture. This is the approach basically inherited from earlier 3rd/4th gen consoles. As individual tiles could be mirrored and rotated, this allowed to create unique sets from a relatively small amount of tiles, significantly reducing the VRAM usage. The creation process of these tile combination was called "tageing" by the team - short for "montageing".
+
