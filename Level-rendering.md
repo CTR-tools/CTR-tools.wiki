@@ -6,7 +6,7 @@ Unlike previous Crash game that used rail camera to stream long levels from the 
 
 The way it works, every primitive of the level is linked to a PVS data chunk, that regulates what part of BSP tree is currently visible. As player touches the next primitive, BSP visibility is updated according to this precalculated PVS data. The visibility data calculation was a long process, taking about 2 hours to finish on the contemporary hardware. Developers told they had to let it run overnight, only to find bugs the next day. Some bugs were never fixed, like massive flickering in Cortex Castle near the end (if you look back during the fall).
 
-PSX did not have any built-in LoD implementation (i.e. modern mip-mapping), so most late games in the PSX library implemented some kind of mesh and/or texture LoDs in attempts to render more stuff on the screen. Best example would be Spyro trilogy, that allowed to see untextured buildings in the distance, which works much better than usual fog that occludes everything within meters from the player.
+PSX did not have any built-in LoD implementation (https://en.wikipedia.org/wiki/Level_of_detail_(computer_graphics)) (i.e. modern mip-mapping), so most late games in the PSX library implemented some kind of mesh and/or texture LoDs in attempts to render more stuff on the screen. Best example would be Spyro trilogy, that allowed to see untextured buildings in the distance, which works much better than usual fog that occludes everything within meters from the player.
 
 Another known hardware problem to solve was texture wobbling and by the end of the PSX life cycle it was already known that primitive subdivision closer to the camera did the trick.
 
