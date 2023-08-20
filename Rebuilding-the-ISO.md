@@ -9,7 +9,7 @@ These tools are required for the tool chain to work correctly:
 
 _Warning! Tools are not included in the repo folder! You'll have to download them separately._
 
-## Preparitions
+## Preparations
 - Download ```iso-rebuild``` folder and copy its contents anywhere on your hard drive. If your folder is ```C:\ctr-rebuild\```, the full path to ```_BUILD.BAT``` will look like ```C:\ctr_rebuild\_BUILD.BAT```. A common practice is to avoid spaces in folder name.
 - Download the tools above and extract to corresponding folders in ```tools``` folder of ```iso-rebuild```
 - Drag-drop CTR ISO image (iso or bin/cue format) on ```_INIT.BAT``` file. This will generate ctr_rebuild folder with all the CD data and ctr_rebuild.xml ISO description file. Inside the ctr_rebuild folder you will also find bigfile folder, containing extracted bigfile.big data.
