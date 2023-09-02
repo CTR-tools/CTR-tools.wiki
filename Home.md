@@ -14,6 +14,7 @@ Welcome to the CTR-tools wiki!
 * [[Rebuilding the ISO]] - learn how to rebuild main game data container and ISO image
 * [[Texture editing]] - learn how to replace in-game textures with custom ones
 * [[Custom model import]] - learn how to import custom model into the game
+* [[Edit music and SFX]] - learn how to replace in-game music and various sound effects
 * [[Level rendering]] - learn how CTR renders the level
 
 ## Source code
