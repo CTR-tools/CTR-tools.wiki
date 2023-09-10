@@ -23,19 +23,25 @@
 
 ## Restrictions
 ### File size
-If you want to play song on vanilla exe, HOWL song must fit into 0x5800 bytes (about 22,5kb). Please note that this isn't source MIDI size, but target CSEQ size. The more notes you have, the more space it occupies.
+If you want to play the song on the vanilla exe, it must fit into 0x5800 bytes (about 22,5kb). It was likely an arbitrary choice to fit any original songs. Please note that this isn't source MIDI size, but target CSEQ size. The more notes you have, the more space it occupies.
 
 ### Loops
-HOWL doesn't support looping points, your song must be designed to be an endless loop. This also means you can't have a unique intro (a thing a lot of NES/SNES games did).
+HOWL doesn't support looping points, your song must be designed to be an endless loop. This also means you can't have unique intros (a lot of NES/SNES games did it for example).
 
 ### Sample rate
 To keep it low, use no more than 8-16khz. there is only 512kb RAM on PSX SPU and that also contains other in-game stuff.
 
 ### Instruments
-You're limited by the PSX SPU hardware that only allows 24 channels and every percussion sample uses a channel as well. While you can have as many instruments in a track as you want, the more notes are playing simultaneously, the higher the chance to encounter random mutes and chop offs.
+You're limited by the PSX SPU hardware that only allows 24 channels (and every percussion sample uses a separate channel as well). While you can have many instruments in the song, the more notes are playing simultaneously, the higher the chance to encounter random mutes and chop offs. Also don't forget other in-game sounds are using the same hardware, you will compete for free channels with the kart engine, game sfx, char taunts, etc.  
 
 ### Chords
 Chords take up a lot of channels if played using single note commands. Thus if you song is uses let's say powerchrods, you can bake a single chord sample and use that instead. You'll also have to reprogram your MIDI to only call base note instead of a chord. This saves a lot of channels. This also can be used if you have some kind of percussion to always play at the same time, like snare + hand clap. You can render that as a single sample and just use single MIDI clap command, for example. 
 
 ### Sample attack offset
-Unlike some advanced tracker engines, HOWL doesnt support custom sample starting points, so your samples should not include any extra silence in the beginning.
+Unlike some advanced tracker engines, HOWL doesn't support custom sample starting points, so your samples should not include any extra silence in the beginning - the attack must come as soon as possible, the sooner - the better. 
+
+## Multiple samples per instrument
+HOWL doesn't support multiple samples per instrument. You can however overcome it by splitting your notes across different tracks and assigning individual samples to those track. Let's say you have a high and low piano melody, if you split those into 2 separate tracks, you can use C5 sample for high and C3 sample for low.
+
+# Root note
+The root note in HOWL is 60 or C5, so if you want an easy MIDI conversion, just provide a C5 sample. This is more of a general design rule, but don't just blindly use C5 sample. If your melody is build around C4. Instead of stretching C5 sample down the octave, you'd probably want to use C4 source sample to somewhat increase the quality of your melody. Be aware that either you need to find the correct C5 frequency for that sample or shift your entire track an octave up or down - a trick you can see used often in the original CTR.
