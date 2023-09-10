@@ -40,8 +40,8 @@ Chords take up a lot of channels if played using single note commands. Thus if y
 ### Sample attack offset
 Unlike some advanced tracker engines, HOWL doesn't support custom sample starting points, so your samples should not include any extra silence in the beginning - the attack must come as soon as possible, the sooner - the better. 
 
-## Multiple samples per instrument
+### Multiple samples per instrument
 HOWL doesn't support multiple samples per instrument. You can however overcome it by splitting your notes across different tracks and assigning individual samples to those track. Let's say you have a high and low piano melody, if you split those into 2 separate tracks, you can use C5 sample for high and C3 sample for low.
 
-# Root note
+### Root note
 The root note in HOWL is 60 or C5, so if you want an easy MIDI conversion, just provide a C5 sample. This is more of a general design rule, but don't just blindly use C5 sample. If your melody is build around C4. Instead of stretching C5 sample down the octave, you'd probably want to use C4 source sample to somewhat increase the quality of your melody. Be aware that either you need to find the correct C5 frequency for that sample or shift your entire track an octave up or down - a trick you can see used often in the original CTR.
