@@ -1,6 +1,6 @@
 ctrviewer allows to load CTR levels from BIGFILE.BIG, however it is also possible to load individual LEV files from ```levels``` folder. Before going on, make sure you are familiar with [CTR file formats](https://github.com/CTR-tools/CTR-tools/wiki/File-formats).
 
-# CUstom level loading
+# Custom level loading
 For this example we'll work with Tile Trauma, found in CTR-ModSDK.
 - download ```data.lev``` and ```data.vrm``` files. (TO DO: links?)
 - locate ```levels``` folder in viewer's root folder, if it's not there, create one.
