@@ -54,6 +54,13 @@ Usage: ```lng2txt.exe C:\example\somefile.lng```
 
 While translating, keep in mind that you cannot change string order and add or remove entries. Also, you're limited to the original CTR charset.
 
+# bash_dat
+This utility handles minor Crash Bash branch in CTR-tools. It is a "swiss-knife" tool supporting multiple files at once. You can:
+* Split CRASHBSH.DAT into separate file (put DAT and PSX EXE in the same folder and use PSX EXE as drag-drop PSX EXE on the bash_dat)
+* Split SFX files into native PSX VB/VH/SEQ files
+* Export textures from TEX files
+* Export some models from MDL files
+
 ## CTR-tools-gui
 Intended to be a frontend for all CTRFramework functionality in a single app, which might be easier to access, but less convenient in some scenarios.
 
