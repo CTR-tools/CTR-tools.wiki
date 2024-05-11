@@ -11,6 +11,7 @@ Welcome to the CTR-tools wiki!
 * [[Level data extraction]] - describes the process of content extraction and reviews the resulting content
 * [[Language swap]] - learn how to seamlessly translate the game to supported PAL languages
 * [[Level rendering]] - learn how CTR renders the level
+* [[Model rendering]] - learn about CTR model format
 * [[Load custom levels in viewer]] - learn about custom level preview feature in ctrviewer
 
 ### Content editing
