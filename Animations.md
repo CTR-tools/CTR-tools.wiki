@@ -20,7 +20,7 @@ Animations can be either raw or compressed. Raw frames store straight up sets of
 This compression format is straight up Crash Bandicoot 2 algorithm, recycled for the new engine. Here's [the original Crash 2 reference doc by warenhuis](https://github.com/warenhuis/Crash-Bandicoot-2-Modelexport/blob/master/Crash%20Bandicoot%202%20and%203%20Model%20Entry.pdf) (last section of it) from [Crash Bandicoot 2 Modelexport repo](https://github.com/warenhuis/Crash-Bandicoot-2-Modelexport) for the reference.
 
 ## Interpolation notes
-While it might be tempting to implement simple linear interpolation between frames, possibly using some smoothing formulas, it is important to remember the original game data is a bit "noisy", due to quantization both in time and space.
+While it might be tempting to implement simple linear interpolation between frames, possibly using some smoothing formulas, it is important to remember the original game data is a bit "noisy", due to quantization in both time and space, since it truncates the values to 8 bit range, leaving only 256 distinct values per axis.
 
 Here's our source curve (represents a position change in time by some axis):
 
@@ -34,7 +34,7 @@ If we approximate that using linear interpolation, we still get something close 
 
 ![03_linear_approx](https://github.com/CTR-tools/CTR-tools/assets/13422696/31ad6de9-c43a-4c78-969e-f6dcd7f26307)
 
-However, the position itself is quantized in space too (vertically), using 1 byte per value (8 bits), which means only 256 distinct values available:
+However, the position itself is quantized in space too (vertically):
 
 ![04_quantized_2x](https://github.com/CTR-tools/CTR-tools/assets/13422696/0c1d7a3c-7cb8-4dce-876a-097b38e56301)
 
