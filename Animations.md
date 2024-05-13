@@ -46,8 +46,9 @@ Here's the comparison of linear interpolation with and without vertical quantiza
 
 ![06_comparison](https://github.com/CTR-tools/CTR-tools/assets/13422696/f4510a11-07ce-4dbc-ab97-f2c7a0dee207)
 
-# Solutions
-Because every vertex is interpolated separately, naive frame interpolation is known to cause a significant wobble effect on static meshes. This effect can be noticed in Quake 2 engine as well, since it used somewhat similar animation compression principles, hence resulted in similar visual artifacts.
+## Solutions
+Because every vertex is interpolated separately, naive frame interpolation is known to cause a significant wobble effect on static meshes. This effect can be noticed in Quake 2 engine as well, since it used somewhat similar animation compression principles, hence resulted in similarly looking visual artifacts.
+
 https://www.reddit.com/r/AskGames/comments/5zb9eb/quake_2_has_some_really_wobbly_weapon_models/
 
 It is possible to somewhat approximate the original curve using Fourier series (Signal Reconstruction from Quantized Noisy Samples).
