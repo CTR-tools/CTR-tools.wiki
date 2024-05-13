@@ -1,7 +1,7 @@
-Animations in CTR are stored as a pre-baked static set of frames, played in-game as a [flip book](https://en.wikipedia.org/wiki/Flip_book). While you can interpret each frame as an animation keyframe, most likely they do not correspond to the source key frames, being just a quantization of the final animation sequence. Game engine also implements built-in interpolation - if animation is flagged as interpolated, game will generated transitional frames, effectively doubling the amount of available frames.
+Animations in CTR are stored as a pre-baked static set of frames, treated by the game as a [flip book](https://en.wikipedia.org/wiki/Flip_book) (like GIF animation). While you can interpret each frame as an animation keyframe, most likely they do not correspond to the source key frames, being just a quantization of the final animation sequence. Game engine also implements built-in interpolation - if animation is flagged as interpolated, game will generate additional transitional frames, effectively doubling the amount of available data.
 
 ## Kart animations
-Every kart model includes 4 basic animations:
+Every kart model includes 4 pre-baked animations (as seen in final versions of the game, betas may differ):
 * **turn** - character leans from left to right, 21 frames. Frame 10 represents the idle driver stance, as seen at the starting line.
 * **reverse** - character looks behind, 4 frames, interpolated.
 * **bump** - character hits the wall, 8 frames, interpolated.
@@ -47,9 +47,9 @@ Here's the comparison of linear interpolation with and without vertical quantiza
 ![06_comparison](https://github.com/CTR-tools/CTR-tools/assets/13422696/f4510a11-07ce-4dbc-ab97-f2c7a0dee207)
 
 # Solutions
-Naive frame interpolation is known to cause the wobbly effect, as seen in Quake 2 engine, that used somewhat similar animation compression principles, hence results in similar visual artifacts.
+Because every vertex is interpolated separately, naive frame interpolation is known to cause a significant wobble effect on static meshes. This effect can be noticed in Quake 2 engine as well, since it used somewhat similar animation compression principles, hence resulted in similar visual artifacts.
 https://www.reddit.com/r/AskGames/comments/5zb9eb/quake_2_has_some_really_wobbly_weapon_models/
 
-To solve this fundamental problem it is common to use Fourier series (Signal Reconstruction from Quantized Noisy Samples).
+It is possible to somewhat approximate the original curve using Fourier series (Signal Reconstruction from Quantized Noisy Samples).
 * https://en.wikipedia.org/wiki/Fourier_series
 * https://arxiv.org/pdf/2201.03114
