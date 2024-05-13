@@ -3,7 +3,7 @@ Animations in CTR are stored as a pre-baked static set of frames, played in-game
 ## Compression notes
 Animations can be either raw or compressed. Raw frames store straight up sets of XYZ coordinates, while compressed frames used Naughty Dog's in-house delta compression to minimize RAM usage.
 
-This compression format is straight up Crash Bandicoot 2 compression algorithm, recycled for the new engine. Here's [the original Crash 2 reference doc by warenhuis](https://github.com/warenhuis/Crash-Bandicoot-2-Modelexport/blob/master/Crash%20Bandicoot%202%20and%203%20Model%20Entry.pdf) from [Crash Bandicoot 2 Modelexport repo](https://github.com/warenhuis/Crash-Bandicoot-2-Modelexport) for the reference.
+This compression format is straight up Crash Bandicoot 2 compression algorithm, recycled for the new engine. Here's [the original Crash 2 reference doc by warenhuis](https://github.com/warenhuis/Crash-Bandicoot-2-Modelexport/blob/master/Crash%20Bandicoot%202%20and%203%20Model%20Entry.pdf) (last section of it) from [Crash Bandicoot 2 Modelexport repo](https://github.com/warenhuis/Crash-Bandicoot-2-Modelexport) for the reference.
 
 ## Interpolation notes
 While it might be tempting to implement simple linear interpolation between frames, possibly using some smoothing formulas, it is important to remember the original game data is a bit "noisy", due to added quantization.
