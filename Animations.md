@@ -9,21 +9,27 @@ This compression format is straight up Crash Bandicoot 2 compression algorithm, 
 While it might be tempting to implement simple linear interpolation between frames, possibly using some smoothing formulas, it is important to remember the original game data is a bit "noisy", due to added quantization.
 
 Here's our source curve (represents a position change in time by some axis):
+
 ![01_source_anim](https://github.com/CTR-tools/CTR-tools/assets/13422696/d94987a7-2391-41d7-8e3a-7131762a093c)
 
 First we quantize it in time (vertical line is a single frame):
+
 ![02_quantized_anim](https://github.com/CTR-tools/CTR-tools/assets/13422696/4edb3777-4096-4755-848d-928120048fb6)
 
 If we approximate that using linear interpolation, we still get something close to the original curve:
+
 ![03_linear_approx](https://github.com/CTR-tools/CTR-tools/assets/13422696/31ad6de9-c43a-4c78-969e-f6dcd7f26307)
 
 However, the position iteself is quantized too (vertically) - 1 byte per value, which means only 256 distinct values available:
+
 ![04_quantized_2x](https://github.com/CTR-tools/CTR-tools/assets/13422696/0c1d7a3c-7cb8-4dce-876a-097b38e56301)
 
 Now, since our source data is of lower resolution, out linear interpolation works much worse, actually increasing the error in some places:
+
 ![05_linear_2x](https://github.com/CTR-tools/CTR-tools/assets/13422696/b7dceec9-f8a4-4f07-a7b1-f1ab522de1e4)
 
-Here's the comparison of linear interpolation with and without vertical quantization
+Here's the comparison of linear interpolation with and without vertical quantization:
+
 ![06_comparison](https://github.com/CTR-tools/CTR-tools/assets/13422696/f4510a11-07ce-4dbc-ab97-f2c7a0dee207)
 
 # Solutions
