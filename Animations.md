@@ -38,7 +38,7 @@ However, the position itself is quantized in space too (vertically), using 1 byt
 
 ![04_quantized_2x](https://github.com/CTR-tools/CTR-tools/assets/13422696/0c1d7a3c-7cb8-4dce-876a-097b38e56301)
 
-Now, since our source data is of lower resolution, linear interpolation works much worse, actually increasing the error in some places:
+Now, since our source data is of lower resolution, linear interpolation works much worse:
 
 ![05_linear_2x](https://github.com/CTR-tools/CTR-tools/assets/13422696/b7dceec9-f8a4-4f07-a7b1-f1ab522de1e4)
 
@@ -47,7 +47,9 @@ Here's the comparison of linear interpolation with and without vertical quantiza
 ![06_comparison](https://github.com/CTR-tools/CTR-tools/assets/13422696/f4510a11-07ce-4dbc-ab97-f2c7a0dee207)
 
 ## Solutions
-Because every vertex is interpolated separately, naive frame interpolation is known to cause a significant wobble effect on static meshes. This effect can be noticed in Quake 2 engine as well, since it used somewhat similar animation compression principles, hence resulted in similarly looking visual artifacts.
+By now, if you think that this is similar to native PSX wobble, you are correct. But unfortunately it is not possible to apply same restoration techniques like PGXP (it makes sure that no truncation errors were introduced by the hardware). But in this case, the source data is already truncated, so the introduced mistake is already there.
+
+Due to this truncation, because every vertex is interpolated separately, naive frame interpolation is known to cause a significant wobble effect on static meshes. This effect can be noticed in Quake 2 engine as well, since it used somewhat similar animation compression principles, hence resulted in similarly looking visual artifacts.
 
 https://www.reddit.com/r/AskGames/comments/5zb9eb/quake_2_has_some_really_wobbly_weapon_models/
 
