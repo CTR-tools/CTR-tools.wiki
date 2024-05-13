@@ -49,7 +49,7 @@ Here's the comparison of linear interpolation with and without vertical quantiza
 ## Solutions
 By now, if you think that this is similar to native PSX wobble, you are correct. But unfortunately it is not possible to apply same restoration techniques like PGXP (it makes sure that no truncation errors were introduced by the hardware). But in this case, the source data is already truncated, so the introduced mistake is already there.
 
-Due to this truncation, because every vertex is interpolated separately, naive frame interpolation is known to cause a significant wobble effect on static meshes. This effect can be noticed in Quake 2 engine as well, since it used somewhat similar animation compression principles, hence resulted in similarly looking visual artifacts.
+Due to this truncation, because every vertex is interpolated separately, naive frame interpolation is known to cause a significant wobble effect on static meshes. This effect can be noticed in Quake source ports as well, since it used somewhat similar animation compression principles, hence resulted in similarly looking visual artifacts.
 
 https://www.reddit.com/r/AskGames/comments/5zb9eb/quake_2_has_some_really_wobbly_weapon_models/
 
