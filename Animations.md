@@ -20,11 +20,11 @@ If we approximate that using linear interpolation, we still get something close 
 
 ![03_linear_approx](https://github.com/CTR-tools/CTR-tools/assets/13422696/31ad6de9-c43a-4c78-969e-f6dcd7f26307)
 
-However, the position iteself is quantized too (vertically) - 1 byte per value, which means only 256 distinct values available:
+However, the position itself is quantized too (vertically) - 1 byte per value, which means only 256 distinct values available:
 
 ![04_quantized_2x](https://github.com/CTR-tools/CTR-tools/assets/13422696/0c1d7a3c-7cb8-4dce-876a-097b38e56301)
 
-Now, since our source data is of lower resolution, out linear interpolation works much worse, actually increasing the error in some places:
+Now, since our source data is of lower resolution, linear interpolation works much worse, actually increasing the error in some places:
 
 ![05_linear_2x](https://github.com/CTR-tools/CTR-tools/assets/13422696/b7dceec9-f8a4-4f07-a7b1-f1ab522de1e4)
 
