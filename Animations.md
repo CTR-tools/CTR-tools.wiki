@@ -1,12 +1,26 @@
-Animations in CTR are stored as a pre-baked static set of frames, played in-game as a [flip book](https://en.wikipedia.org/wiki/Flip_book). While you can interpret each frame as an animation keyframe, most likely they do not correspond to the source key frames, being just a quantization of the final animation.
+Animations in CTR are stored as a pre-baked static set of frames, played in-game as a [flip book](https://en.wikipedia.org/wiki/Flip_book). While you can interpret each frame as an animation keyframe, most likely they do not correspond to the source key frames, being just a quantization of the final animation sequence. Game engine also implements built-in interpolation - if animation is flagged as interpolated, game will generated transitional frames, effectively doubling the amount of available frames.
+
+## Kart animations
+Every kart model includes 4 basic animations:
+* **turn** - character leans from left to right, 21 frames. Frame 10 represents the idle driver stance, as seen at the starting line.
+* **reverse** - character looks behind, 4 frames, interpolated.
+* **bump** - character hits the wall, 8 frames, interpolated.
+* **jump** - character jumps, 4 frames.
+
+## Scripted animations
+In many cases, what you see in the game is a clever mix of pre-baked sequences blended with scaling/rotation/vertex color manipulation. For example, a "burn out" animation:
+* the kart starts spinning covered in soot
+* once it stops, the character shakes the soot off
+
+What really happens is the game disables player's inputs, paints vertex colors black, then keeps changing kart rotation for a few spins. Once this is done, it wobbles between a few turn animation frames to emulate shaking and removes black vertex color effect. Then it enables controls again and you're ready to keep going.
 
 ## Compression notes
 Animations can be either raw or compressed. Raw frames store straight up sets of XYZ coordinates, while compressed frames used Naughty Dog's in-house delta compression to minimize RAM usage.
 
-This compression format is straight up Crash Bandicoot 2 compression algorithm, recycled for the new engine. Here's [the original Crash 2 reference doc by warenhuis](https://github.com/warenhuis/Crash-Bandicoot-2-Modelexport/blob/master/Crash%20Bandicoot%202%20and%203%20Model%20Entry.pdf) (last section of it) from [Crash Bandicoot 2 Modelexport repo](https://github.com/warenhuis/Crash-Bandicoot-2-Modelexport) for the reference.
+This compression format is straight up Crash Bandicoot 2 algorithm, recycled for the new engine. Here's [the original Crash 2 reference doc by warenhuis](https://github.com/warenhuis/Crash-Bandicoot-2-Modelexport/blob/master/Crash%20Bandicoot%202%20and%203%20Model%20Entry.pdf) (last section of it) from [Crash Bandicoot 2 Modelexport repo](https://github.com/warenhuis/Crash-Bandicoot-2-Modelexport) for the reference.
 
 ## Interpolation notes
-While it might be tempting to implement simple linear interpolation between frames, possibly using some smoothing formulas, it is important to remember the original game data is a bit "noisy", due to added quantization.
+While it might be tempting to implement simple linear interpolation between frames, possibly using some smoothing formulas, it is important to remember the original game data is a bit "noisy", due to quantization both in time and space.
 
 Here's our source curve (represents a position change in time by some axis):
 
@@ -20,7 +34,7 @@ If we approximate that using linear interpolation, we still get something close 
 
 ![03_linear_approx](https://github.com/CTR-tools/CTR-tools/assets/13422696/31ad6de9-c43a-4c78-969e-f6dcd7f26307)
 
-However, the position itself is quantized too (vertically) - 1 byte per value, which means only 256 distinct values available:
+However, the position itself is quantized in space too (vertically), using 1 byte per value (8 bits), which means only 256 distinct values available:
 
 ![04_quantized_2x](https://github.com/CTR-tools/CTR-tools/assets/13422696/0c1d7a3c-7cb8-4dce-876a-097b38e56301)
 
@@ -33,6 +47,9 @@ Here's the comparison of linear interpolation with and without vertical quantiza
 ![06_comparison](https://github.com/CTR-tools/CTR-tools/assets/13422696/f4510a11-07ce-4dbc-ab97-f2c7a0dee207)
 
 # Solutions
+Naive frame interpolation is known to cause the wobbly effect, as seen in Quake 2 engine, that used somewhat similar animation compression principles, hence results in similar visual artifacts.
+https://www.reddit.com/r/AskGames/comments/5zb9eb/quake_2_has_some_really_wobbly_weapon_models/
+
 To solve this fundamental problem it is common to use Fourier series (Signal Reconstruction from Quantized Noisy Samples).
 * https://en.wikipedia.org/wiki/Fourier_series
 * https://arxiv.org/pdf/2201.03114
