@@ -12,6 +12,7 @@ Welcome to the CTR-tools wiki!
 * [[Language swap]] - learn how to seamlessly translate the game to supported PAL languages
 * [[Level rendering]] - learn how CTR renders the level
 * [[Load custom levels in viewer]] - learn about custom level preview feature in ctrviewer
+* [[Animation resolution]] - notes about animations
 
 ### Content editing
 * [[Kaitai Struct tutorial]] - learn how to use KSY file to preview structured game data in your browser
