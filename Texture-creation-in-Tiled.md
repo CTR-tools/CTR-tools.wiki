@@ -25,3 +25,9 @@ Here are two texture I came up with: a corner piece and an edge middle piece.
 And this is what it looks like in Blender, mapped to some mesh. You can notice the texture spans across 4 quads. This is the general rule you should keep in mind while designing your tracks.
 
 ![image](https://github.com/CTR-tools/CTR-tools/assets/13422696/33581fe5-bdfc-4508-a6ef-bc643a6f26db)
+
+Once you have a texture map file on your disk (tmx), you can use a tool to automatically create all textures required by CTR engine.
+
+For future larger scale projects it is recommended to structure your files. For example, create separate folders for textures and tilesets, as well as keep names consistent between tilesets and the maps that use it.
+
+Also avoid using any color quantizers (aka color reducers) manually in the process, you want to keep source textures in your project, so you can modify it later without any losses in quality. Basically, leave it for the toolset to handle. But if you're aware of the limitations and still want to do it manually, keep in mind that every single tile is converted to 16 bits separately, so if you'll attempt to quantize your entire tileset to 16 colors, it will result in a very low color imagery, looking much worse than it is actually able to in the game.
