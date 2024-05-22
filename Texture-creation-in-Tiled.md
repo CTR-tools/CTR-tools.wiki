@@ -30,6 +30,8 @@ And this is what it looks like in Blender, mapped to some mesh. You can notice t
 
 Once you have a texture map file on your disk (tmx), you can use a tool to automatically create all textures required by CTR engine.
 
+## Guidelines
+
 For future larger scale projects it is recommended to structure your files. For example, create separate folders for textures and tilesets, as well as keep names consistent between tilesets and the maps that use it.
 
 Also avoid using any color quantizers (aka color reducers) manually in the process, you want to keep source textures in your project, so you can modify it later without any losses in quality. Basically, leave it for the toolset to handle. But if you're aware of the limitations and still want to do it manually, keep in mind that every single tile is converted to 16 bits separately, so if you'll attempt to quantize your entire tileset to 16 colors, it will result in a very low color imagery, looking much worse than it is actually able to in the game.
