@@ -2,8 +2,7 @@ CTR engine uses a complex LoD system, using various techniques to achieve its fi
 
 The most essential part that defines the game's look and feel is the way the up close textures are treated. The approach is similar to NES/SNES era games where your typical background layer had to be assembled using smaller square images, aka tiles. Artists were able to produce fantastic backgrounds using as little VRAM as they possibly could, reusing same tiles, mirroring and rotating them. This is what helped to create huge JRPG worlds using just a small tileset. Here's one example from Papu's Pyramid. The artist have created a big direction sign using only 2 tiles - a corner tile, a a "half-arrow" tile. 
 
-![tiles_example_sign_yellow](https://github.com/CTR-tools/CTR-tools/assets/13422696/dab2ace6-3a45-4840-90cf-3bdfe67ab460)
-
+![tiles_example_sign_yellow](https://github.com/CTR-tools/CTR-tools/assets/13422696/0fc860e5-cca1-40a4-93bc-65a6071d1004)
 
 ## Creating your first CTR texture
 Since the approach is similar to a map creation, we can actually use Tiled map editor to create our materials.
