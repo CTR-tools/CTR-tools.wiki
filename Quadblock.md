@@ -1,4 +1,4 @@
-What we refer to as quadblock in our codebase, was originally called tFrag (short for tesselated fragment). The technology behind CTR later evolved into Jak & Daxter engine on PS2, you can read more about it in the presenatation called [The technology of Jak and Daxter](https://www.slideserve.com/dcallaway/the-technology-of-jak-amp-daxter-powerpoint-ppt-presentation) by Stephen White.
+What we refer to as quadblock in our codebase (you guessed it - a block of quads), was originally called tFrag (short for tesselated fragment). The technology behind CTR later evolved into Jak & Daxter engine on PS2, you can read more about it in the presenatation called [The technology of Jak and Daxter](https://www.slideserve.com/dcallaway/the-technology-of-jak-amp-daxter-powerpoint-ppt-presentation) by Stephen White.
 
 Without further ado, exhibit A - the quadblock:
 
