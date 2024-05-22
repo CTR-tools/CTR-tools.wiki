@@ -1,10 +1,10 @@
-What we refer to as quadblock in our codebase (you've guessed it - a block of quads), was originally called tFrag (short for tesselated fragment). The technology behind CTR later evolved into Jak & Daxter engine on PS2, you can read more about it in the presenatation called [The technology of Jak and Daxter](https://www.slideserve.com/dcallaway/the-technology-of-jak-amp-daxter-powerpoint-ppt-presentation) by Stephen White.
+What we refer to as quadblock in our codebase (you've guessed it - a block of quads), was originally called tFrag (short for tesselated fragment). The technology behind CTR later evolved into Jak & Daxter engine on PS2, you can read more about it in the presentation called [The technology of Jak and Daxter](https://www.slideserve.com/dcallaway/the-technology-of-jak-amp-daxter-powerpoint-ppt-presentation) by Stephen White.
 
 Without further ado, exhibit A - the quadblock:
 
 ![quadblock](https://github.com/CTR-tools/CTR-tools/assets/13422696/a2505f0d-899d-40cf-a44f-265ba2fad74d)
 
-Entire static scenery, used to refer to as "background" by the original devs, was converted into this small tesselated fragments. The idea was to make the mesh very dense and detailed up close and drop the level of details based on the distance. To achieve that, CTR combines different techniques for different level of details.
+Entire static scenery, used to refer to as "background" by original devs, was converted into a set of these small tesselated fragments. The idea was to make the mesh very dense and detailed up close and drop the level of details based on the distance. To achieve that, CTR combines different techniques for different level of details.
 
 A single level fragment consists of 9 core vertices, forming a 2x2 grid of quads. The level format doesn't store any face indices - vertices are stored in a specific order, so face order is hardcoded. To generate low LoD, the game takes 4 corner vertices of the piece and builds a single quad that loosely reproduces the original 4 quad shape. It uses position morphing to avoid the artifacts known as "lod popping". To achieve higher levels of detail, every quad gets tesselated down to additional 4x4 quad grids. A special flag allows to reduce that to 4x2 or even 4x1 if you need a rectangular texture. Another thing tesselation helps with is PSX texture warping - the more dense your mesh is, the less it warps around.
 
