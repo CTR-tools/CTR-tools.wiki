@@ -5,7 +5,7 @@ The most essential part that defines the game's look and feel is the way the up 
 ![tiles_example_sign_yellow](https://github.com/CTR-tools/CTR-tools/assets/13422696/0fc860e5-cca1-40a4-93bc-65a6071d1004)
 
 ## Creating your first CTR texture
-Since the approach is similar to a map creation, we can actually use Tiled map editor to create our materials.
+Since the approach is similar to map creation, we can actually use Tiled map editor to create our materials.
 * https://www.mapeditor.org/
 
 First of all, prepare your source tiles. The recommended size is 64x64 per tile. In case you'll go low on vram, you can reduce the size to 64x48. This ensures it leaves exactly 24 pixels stripe, for texture packer to fit smaller lod levels in. Here's the small 128x128 texture containing 4 tiles I will use for our first material. The choice here is simple - individual tiles are actual square tiles, naturally divided into squares, so we don't have to care about matching them together. You can throw in more pieces for variety, but remember that the goal is to fit into limited VRAM and you only have about 2048x512 of 4bit texture space! (even less in reality, cause there is one 256x256 page reserved for characters and you still need to store palettes.)
