@@ -21,6 +21,7 @@ Welcome to the CTR-tools wiki!
 * [[Texture editing]] - learn how to replace in-game textures with custom ones
 * [[Custom model import]] - learn how to import custom model into the game
 * [[Edit music and SFX]] - learn how to replace in-game music and various sound effects
+* [[Material prototyping]] - learn how to create CTR-ish textures
 
 ## Source code
 * [[Coding guidelines]]
