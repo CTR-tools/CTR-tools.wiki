@@ -1,4 +1,4 @@
-CTR engine uses a complex LoD system, using various techniques to achieve its final picture (you can read more in [[Level rendering]]).
+CTR engine uses a complex LoD system, using various techniques to achieve its final picture (you can read more in [[Level rendering]] and [[Quadblock]]).
 
 The most essential part that defines the game's look and feel is the way the up close textures are treated. The approach is similar to NES/SNES era games where your typical background layer had to be assembled using smaller square images, aka tiles. Artists were able to produce fantastic backgrounds using as little VRAM as they possibly could, reusing same tiles, mirroring and rotating them. This is what helped to create huge JRPG worlds using just a small tileset. Here's one example from Papu's Pyramid. The artist have created a big direction sign using only 2 tiles - a corner tile, a a "half-arrow" tile. 
 
