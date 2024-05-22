@@ -1,11 +1,14 @@
 CTR engine uses a complex LoD system, using various techniques to achieve its final picture (you can read more in [[Level rendering]]).
 
-The most essential part that defines the game's look and feel is the way the up close textures are treated. The approach is similar to NES/SNES era games where your typical background layer had to be assembled using smaller square images, aka tiles. Artists were able to produce fantastic backgrounds using as little VRAM as they possibly could, reusing same tiles, mirroring and rotating them. This is what helped to create huge JRPG worlds using just a small tileset.
+The most essential part that defines the game's look and feel is the way the up close textures are treated. The approach is similar to NES/SNES era games where your typical background layer had to be assembled using smaller square images, aka tiles. Artists were able to produce fantastic backgrounds using as little VRAM as they possibly could, reusing same tiles, mirroring and rotating them. This is what helped to create huge JRPG worlds using just a small tileset. Here's one example from Papu's Pyramid. The artist have created a big direction sign using only 2 tiles - a corner tile, a a "half-arrow" tile. 
 
-Since the approach is similar, we can actually use Tiled map editor to create our materials.
-* https://www.mapeditor.org/
+![tiles_example_sign_yellow](https://github.com/CTR-tools/CTR-tools/assets/13422696/dab2ace6-3a45-4840-90cf-3bdfe67ab460)
+
 
 ## Creating your first CTR texture
+Since the approach is similar to a map creation, we can actually use Tiled map editor to create our materials.
+* https://www.mapeditor.org/
+
 First of all, prepare your source tiles. The recommended size is 64x64 per tile. In case you'll go low on vram, you can reduce the size to 64x48. This ensures it leaves exactly 24 pixels stripe, for texture packer to fit smaller lod levels in. Here's the small 128x128 texture containing 4 tiles I will use for our first material. The choice here is simple - individual tiles are actual square tiles, naturally divided into squares, so we don't have to care about matching them together. You can throw in more pieces for variety, but remember that the goal is to fit into limited VRAM and you only have about 2048x512 of 4bit texture space! (even less in reality, cause there is one 256x256 page reserved for characters and you still need to store palettes.)
 
 ![marble2_tiles](https://github.com/CTR-tools/CTR-tools/assets/13422696/412d0625-de94-4bf4-bf73-3fcc6149a62d)
