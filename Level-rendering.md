@@ -10,7 +10,7 @@ PSX did not have any built-in LoD implementation (https://en.wikipedia.org/wiki/
 
 Another known hardware problem to solve was texture wobbling and by the end of the PSX life cycle it was already known that primitive subdivision closer to the camera did the trick.
 
-In an attempt to address both issues at once, Naughty Dog came up with the idea, that pretty much resembles modern tesselation. Levels were made of the complex primitives, that would be represented by a single quad in a distance, then morph to 4 quads as you get closer, and finally these 4 quads are tesselated down to much smaller 16x16 grid, allowing to use mind blowing for psx 256x256 texture resolution. The system was later refined for Jak & Daxter game and patented by Sony circa 2002-2003.
+In an attempt to address both issues at once, Naughty Dog came up with the idea, that pretty much resembles modern tesselation. Levels were made of the complex primitives, that would be represented by a single quad in a distance, then morph to 4 quads as you get closer, and finally these 4 quads are tesselated down to much smaller 16x16 grid, allowing to use mind blowing for psx 256x256 texture resolution. The system was later refined for Jak & Daxter game. Sony attempted to patent this solution circa 2002-2003, but it seems it was stuck in a pending status.
 
 The primitive we address to as QuadBlock (originally called tFrag) contains 9 vertices. First 4 vertices form a lowest LoD quad, while the rest generates mid level 4 quads. As low quad is subdivided at runtime, it seamlessly morphs into 4quad mesh. Then it loops through 3 texture LoDs and finally starts to subdivide into a much more detailed mesh, but the overall shape doesn't change whatsoever.
 
