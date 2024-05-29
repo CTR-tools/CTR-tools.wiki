@@ -1,3 +1,6 @@
+# Documentation
+Default Visual Studio ```triple-slash``` documentation functionality is used to document functions.
+
 # Class design
 Classes are designed to be read and written in a uniform way. Every IO class is expected to contain:
 - an empty ```constructor()``` (fields better be initialized with some default values). 
