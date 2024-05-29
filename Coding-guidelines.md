@@ -6,9 +6,9 @@ Classes are designed to be read and written in a uniform way. Every IO class is 
 - a ```Write(BinaryReaderEx)``` method that writes class data starting from current position, ```IWrite``` interface.
 - a static factory method ```FromReader(BinaryReaderEx)``` that returns a new class instance
 
-If class data can be stored as a standalone file:
-- a static factory method ```FromFile(string)``` that wraps reader creation and returns a new class instance
-- ```Save(string)``` method that wraps writer creation and saves class data to file
+If class data can be serialized to a standalone binary file, additionally include:
+- a serializer: ```Save(string)``` method that wraps writer creation and saves class data to file
+- a deserializer: a static factory method ```FromFile(string)``` that wraps reader creation and returns a new class instance
 
 ```BinaryReaderEx``` and ```BinaryWriterEx``` are extension classes derived from standard System.IO classes.
 
@@ -16,7 +16,7 @@ If class data can be stored as a standalone file:
 Arrow function ```=>``` is a preferred way to format oneliners or readonly fields (for example, a static method that just returns a new object)
 
 # var usage
-```var``` keyword is accepted for local declarations and ```foreach``` iterators.
+```var``` keyword is generally accepted for local declarations and ```foreach``` iterators, where the var type is obvious.
 
 # Return early
-Early return are preferred for arguments validation, file system checks, etc.
+Early returns are preferred for arguments validation, file system checks, etc.
