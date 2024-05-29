@@ -17,7 +17,7 @@ When you are drawing primitives on the backbuffer, you basically have 2 colors -
 * 0.5 x Back + 0.5 x Forward (50% transparent)
 * 1.0 x Back + 1.0 x Forward (additive)
 * 1.0 x Back - 1.0 x Forward (subtractive)
-* 1.0 x Back + 0.25 x Forward
+* 1.0 x Back + 0.25 x Forward (additive translucent)
 
 ## Transparency modes
 PSX doesn't support transparency in its modern form (as in full 8 bit alpha mask). Instead it has 1 bit semi-transparency mask and 2 modes to treat this mask. Color is represented in 16 bits 5-5-5-1 format: 5 bits per color channel, 1 bit - stp mask.
