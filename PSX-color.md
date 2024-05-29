@@ -14,10 +14,10 @@ This essentially means that a grey texture pixel (128) mapped to a grey vertex (
 
 ## Color blending modes
 When you are drawing primitives on the backbuffer, you basically have 2 colors - target backbuffer pixel color and current primitive pixel color. PSX can blend these colors in 4 different ways:
-* 0.5 x Back + 0.5 x Forward (50% transparent)
-* 1.0 x Back + 1.0 x Forward (additive)
-* 1.0 x Back - 1.0 x Forward (subtractive)
-* 1.0 x Back + 0.25 x Forward (additive translucent)
+* 0.5 x Back + 0.5 x Front (50% transparent)
+* 1.0 x Back + 1.0 x Front (additive)
+* 1.0 x Back - 1.0 x Front (subtractive)
+* 1.0 x Back + 0.25 x Front (additive translucent)
 
 ## Transparency modes
 PSX doesn't support transparency in its modern form (as in full 8 bit alpha mask). Instead it has 1 bit semi-transparency mask and 2 modes to treat this mask. Color is represented in 16 bits 5-5-5-1 format: 5 bits per color channel, 1 bit - stp mask.
