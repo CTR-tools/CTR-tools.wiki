@@ -16,7 +16,7 @@ NuGet packages are used for dynamic linking, this includes:
 * CTRFramework - base namespace
 * [[CTRFramework.Big]] - BIGFILE parser
 * [[CTRFramework.Models]] - instanced model parser: CTR
-* [[CTRFramework.Sound]] - sound parsers: HOWL, CSEQ, VAG, XA
+* [[CTRFramework.Audio]] - audio parsers: HOWL, XNF, CSEQ, VAG, XA
 * [[CTRFramework.Vram]] - vram and texture parsers: VRM, TIM
 * [[CTRFramework.Lang]] - localization file parser: LNG
 * [[CTRFramework.Shared]] - various helper classes used in the framework \
