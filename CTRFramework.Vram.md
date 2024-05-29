@@ -42,3 +42,14 @@ Tim tim = ctr.GetVram();
 
 ## [BMPHeader.cs](../blob/master/ctr-tools/CTRFramework/Code/vrm/BMPHeader.cs)
 Intermediate helper classes used to convert raw data to System.Drawing.Bitmap objects. Allows to combine raw data with palettes, as well as able to generate grayscale palette in case of missing one.
+
+## [TextureReplacer.cs](../blob/master/ctr-tools/CTRFramework/Code/vrm/TextureReplacer.cs)
+Handles texture replacement feature. User is expected to provide TextureReplacerContext with all the required data (mostly paths and some options) then call TryReplace method.
+
+```C#
+var textureReplacer = new TextureReplacer() {
+  Context = new TextureReplacerContext() { <settings go here> }
+}
+
+textureReplacer.TryReplace();
+```
