@@ -6,17 +6,8 @@ You may have noticed that PSX models imported in modern editors are bland and da
 texture_color = 255; \\white
 vertex_color = 255; \\white
 
-final_pixel = (texture_color + vertex_color) / 2;
+final_pixel_now = (texture_color + vertex_color) / 2;
 final_pixel_psx = texture_color + vertex_color > 255 ? 255 : texture_color + vertex_color;
-```
-
-Same in floats:
-```
-texture_color = 1.0; \\white
-vertex_color = 1.0; \\white
-
-final_pixel = texture_color * vertex_color;
-final_pixel_psx = texture_color * vertex_color * 2 > 1.0 ? 1.0 : texture_color * vertex_color * 2;
 ```
 
 The easiest method to replicate this behavior in a shader that supports diffuse color intensity (sometimes referred to as material color) is to set it to 2.0f. This way you naturally get the original PSX color value.
