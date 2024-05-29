@@ -10,7 +10,7 @@ final_pixel_now = (texture_color + vertex_color) / 2;
 final_pixel_psx = texture_color + vertex_color > 255 ? 255 : texture_color + vertex_color;
 ```
 
-The easiest method to replicate this behavior in a shader that supports diffuse color intensity (sometimes referred to as material color) is to set it to 2.0f. This way you naturally get the original PSX color value.
+This essentially means that a grey texture pixel (128) mapped to a grey vertex (128) equals white (255) on PSX. The easiest method to replicate this behavior in a shader that supports diffuse color intensity (sometimes referred to as material color) is to set its value to 2.0f. This way you naturally get the original PSX color value (you simply negate that division by 2).
 
 ## Color blending modes
 When you are drawing primitives on the backbuffer, you basically have 2 colors - target backbuffer pixel color and current primitive pixel color. PSX can blend these colors in 4 different ways:
