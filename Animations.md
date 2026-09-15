@@ -56,3 +56,8 @@ https://www.reddit.com/r/AskGames/comments/5zb9eb/quake_2_has_some_really_wobbly
 It is possible to somewhat approximate the original curve using Fourier series (Signal Reconstruction from Quantized Noisy Samples).
 * https://en.wikipedia.org/wiki/Fourier_series
 * https://arxiv.org/pdf/2201.03114
+
+## Modern rendering
+Naughty Dog rendering approach can be adapted to modern pipelines using technique currently known as Vertex Animation Texture (VAT). The idea is to write each frame relative delta difference as color to texture.
+
+https://stoyan3d.wordpress.com/2021/07/23/vertex-animation-texture-vat/
