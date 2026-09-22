@@ -17,7 +17,7 @@ Main class, provides shared method to create BigFile object from BIG or TXT file
 ```C#
 BigFile big = BigFile.FromFile("somepath\\bigfile.big");
 
-foreach (var e in big.Entries)
+foreach (var e in big)
 {
 	BigEntry entry = e;
 }
@@ -27,7 +27,7 @@ foreach (var e in big.Entries)
 A reader class for bigfile. Allows to read individual BigEntries from disk without loading it all to RAM.
 
 ```C#
-using (BigFileReader reader = BigFileReader.FromFile("somepath\\bigfile.big"))
+using (BigFileReader reader = BigFileReader.FromFile("somepath\\bigfile.big", LoadingMode.ToRam))
 {
 	while (reader.NextFile())
 	{
